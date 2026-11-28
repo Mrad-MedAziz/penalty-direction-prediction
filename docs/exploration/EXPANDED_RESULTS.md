@@ -1,4 +1,4 @@
-> Journal intermédiaire conservé pour traçabilité. Le rapport final dans reports/ fait autorité sur le statut des résultats. Les essais de posture restent provisoires après l’audit visuel.
+> Intermediate record retained for traceability. The final report in reports/ takes precedence on result status. Pose trials remain provisional following the visual audit.
 
 # Historical coverage extension results
 

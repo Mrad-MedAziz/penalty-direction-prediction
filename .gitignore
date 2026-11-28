@@ -13,7 +13,7 @@ data/processed/*
 .tools/
 tmp/
 output/reproduction/
-output/pdf/verification_visuelle/
+output/pdf/visual_review/
 *.log
 *.aux
 *.out
@@ -35,3 +35,6 @@ data/processed/body_cue_comparison/*
 !data/processed/decision_tree/
 data/processed/decision_tree/*
 !data/processed/decision_tree/*.csv
+
+# Personal learning notes stay outside the public repository
+PYTHON_REFERENCE.md

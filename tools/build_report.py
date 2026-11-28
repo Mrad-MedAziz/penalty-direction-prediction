@@ -17,10 +17,10 @@ def main():
     env = os.environ.copy()
     env['TECTONIC_CACHE_DIR'] = str(ROOT / '.tools/cache')
     subprocess.run([executable, '--keep-logs', '--outdir', str(output),
-                    str(ROOT / 'reports/rapport_final.tex')], check=True, env=env)
+                    str(ROOT / 'reports/final_report.tex')], check=True, env=env)
     import pymupdf
-    pdf = pymupdf.open(output / 'rapport_final.pdf')
-    preview = output / 'verification_visuelle'
+    pdf = pymupdf.open(output / 'final_report.pdf')
+    preview = output / 'visual_review'
     preview.mkdir(exist_ok=True)
     for old in preview.glob('page_*.png'):
         old.unlink()

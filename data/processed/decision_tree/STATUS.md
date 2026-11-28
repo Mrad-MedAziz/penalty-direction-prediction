@@ -1,3 +1,3 @@
-# Statut à la clôture
+# Status at completion
 
-Résultats exploratoires provisoires. L'audit des poses a identifié des erreurs sémantiques ; ces scores ne valident pas la prédiction à partir du corps. Voir reports/rapport_final.tex et reports/resultats_finaux.csv à la racine du projet. Les fichiers de calcul originaux sont conservés pour traçabilité.
+Provisional exploratory results. The pose audit identified semantic errors; these scores do not validate prediction from body cues. See reports/final_report.tex and reports/final_results.csv at the project root. Original calculation files are retained for traceability.

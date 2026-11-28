@@ -87,7 +87,7 @@ def main():
                          'accuracy_percent': float(row.accuracy_percent),
                          'status': 'PROVISIONAL_SOURCE_POSE_AUDIT_FAILED',
                          'interpretation': 'Includes wrong/unverifiable poses; not validated taker-cue evidence'})
-    pd.DataFrame(rows).to_csv(report_dir / 'resultats_finaux.csv', index=False)
+    pd.DataFrame(rows).to_csv(report_dir / 'final_results.csv', index=False)
     status = [
         ('historical_pilot', 'closed_reproduced', '64 penalties; paired comparison on 13'),
         ('historical_extension', 'closed_reproduced', '158 historical penalties; comparison on 21'),
@@ -97,7 +97,7 @@ def main():
         ('toe_orientation_and_ball_distance', 'not_completed', 'Insufficient verified landmarks across dataset'),
     ]
     pd.DataFrame(status, columns=['experiment', 'status', 'scope']).to_csv(
-        report_dir / 'etat_des_experiences.csv', index=False)
+        report_dir / 'experiment_status.csv', index=False)
     summary = {'protected_files_verified': verified_count,
                'media_audit': 'skipped' if args.skip_media_audit else 'passed', 'pilot_rows': 64,
                'pilot_accuracy': p, 'enriched_accuracy': e, 'paired_13_enriched': paired,
