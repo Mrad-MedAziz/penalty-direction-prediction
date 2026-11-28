@@ -1,0 +1,3 @@
+# Optional: render the compiled LaTeX PDF for visual inspection.
+pymupdf
+requests

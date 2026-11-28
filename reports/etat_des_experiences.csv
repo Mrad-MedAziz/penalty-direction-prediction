@@ -1,0 +1,7 @@
+experiment,status,scope
+historical_pilot,closed_reproduced,64 penalties; paired comparison on 13
+historical_extension,closed_reproduced,158 historical penalties; comparison on 21
+centre_sensitivity,closed_descriptive,Same 21 event IDs; no optimal boundary selected
+pose_models,closed_provisional,4 quality exclusions proposed; no new 29-case scores produced
+manual_foot_measurements,closed_exploratory,Image-plane examples only; no validated prediction accuracy
+toe_orientation_and_ball_distance,not_completed,Insufficient verified landmarks across dataset

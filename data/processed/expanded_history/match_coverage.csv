@@ -1,0 +1,393 @@
+match_id,match_date,kick_off,competition_id,season_id,competition_name,season_name,target_player_ids,selected,status
+9742,2018-01-07,16:15:00.000,11,1,La Liga,2017/2018,[5503],True,events_checked
+9754,2018-01-14,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9765,2018-01-21,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9774,2018-01-28,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9783,2018-02-04,16:15:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9794,2018-02-11,16:15:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9799,2018-02-17,16:15:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9811,2018-02-24,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9827,2018-03-01,21:00:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9837,2018-03-04,16:15:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9855,2018-03-18,16:15:00.000,11,1,La Liga,2017/2018,[5503],True,events_checked
+9860,2018-03-31,20:45:00.000,11,1,La Liga,2017/2018,[5503],True,events_checked
+9870,2018-04-07,20:45:00.000,11,1,La Liga,2017/2018,[5503],True,events_checked
+9880,2018-04-14,16:15:00.000,11,1,La Liga,2017/2018,"[5203, 5503, 6583]",True,events_checked
+9889,2018-04-17,21:00:00.000,11,1,La Liga,2017/2018,[5503],True,events_checked
+9912,2018-04-29,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9924,2018-05-06,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5207, 5463, 5503, 5539, 6399]",True,events_checked
+9928,2018-05-09,20:00:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+9948,2018-05-20,20:45:00.000,11,1,La Liga,2017/2018,"[5203, 5503]",True,events_checked
+18245,2018-05-26,20:45:00.000,16,1,Champions League,2017/2018,"[3669, 5207, 5463, 5539, 6399]",True,events_checked
+7525,2018-06-14,15:00:00.000,43,3,FIFA World Cup,2018,[5187],True,events_checked
+7578,2018-06-15,12:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7577,2018-06-15,15:00:00.000,43,3,FIFA World Cup,2018,"[5226, 5237, 5245]",True,events_checked
+7576,2018-06-15,18:00:00.000,43,3,FIFA World Cup,2018,"[5203, 5204, 5207]",True,events_checked
+7530,2018-06-16,10:00:00.000,43,3,FIFA World Cup,2018,[3009],True,events_checked
+7531,2018-06-16,13:00:00.000,43,3,FIFA World Cup,2018,"[5503, 5743]",True,events_checked
+7532,2018-06-16,16:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7529,2018-06-16,19:00:00.000,43,3,FIFA World Cup,2018,"[5463, 5469]",True,events_checked
+7535,2018-06-17,12:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7534,2018-06-17,15:00:00.000,43,3,FIFA World Cup,2018,[10287],True,events_checked
+7533,2018-06-17,18:00:00.000,43,3,FIFA World Cup,2018,"[4320, 4372, 5539]",True,events_checked
+7538,2018-06-18,12:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7536,2018-06-18,15:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7537,2018-06-18,18:00:00.000,43,3,FIFA World Cup,2018,[10955],True,events_checked
+7541,2018-06-19,12:00:00.000,43,3,FIFA World Cup,2018,[3300],True,events_checked
+7539,2018-06-19,15:00:00.000,43,3,FIFA World Cup,2018,"[2941, 5668]",True,events_checked
+7540,2018-06-19,18:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7542,2018-06-20,12:00:00.000,43,3,FIFA World Cup,2018,"[5204, 5207, 5237, 5245]",True,events_checked
+7544,2018-06-20,15:00:00.000,43,3,FIFA World Cup,2018,[5187],True,events_checked
+7543,2018-06-20,18:00:00.000,43,3,FIFA World Cup,2018,"[5203, 5226]",True,events_checked
+7547,2018-06-21,12:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7546,2018-06-21,15:00:00.000,43,3,FIFA World Cup,2018,[3009],True,events_checked
+7545,2018-06-21,18:00:00.000,43,3,FIFA World Cup,2018,"[5463, 5469, 5503, 5743]",True,events_checked
+7548,2018-06-22,12:00:00.000,43,3,FIFA World Cup,2018,"[4320, 4372, 5539]",True,events_checked
+7549,2018-06-22,15:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7550,2018-06-22,18:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7552,2018-06-23,12:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7553,2018-06-23,15:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7551,2018-06-23,18:00:00.000,43,3,FIFA World Cup,2018,[10287],True,events_checked
+7554,2018-06-24,12:00:00.000,43,3,FIFA World Cup,2018,[10955],True,events_checked
+7556,2018-06-24,15:00:00.000,43,3,FIFA World Cup,2018,"[2941, 3300]",True,events_checked
+7555,2018-06-24,18:00:00.000,43,3,FIFA World Cup,2018,[5668],True,events_checked
+7558,2018-06-25,14:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7559,2018-06-25,14:00:00.000,43,3,FIFA World Cup,2018,[5187],True,events_checked
+7557,2018-06-25,18:00:00.000,43,3,FIFA World Cup,2018,"[5204, 5207, 5226]",True,events_checked
+7560,2018-06-25,18:00:00.000,43,3,FIFA World Cup,2018,"[5203, 5237, 5245]",True,events_checked
+7562,2018-06-26,14:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7563,2018-06-26,14:00:00.000,43,3,FIFA World Cup,2018,[3009],True,events_checked
+7561,2018-06-26,18:00:00.000,43,3,FIFA World Cup,2018,"[5463, 5469]",True,events_checked
+7564,2018-06-26,18:00:00.000,43,3,FIFA World Cup,2018,"[5503, 5743]",True,events_checked
+7566,2018-06-27,14:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7567,2018-06-27,14:00:00.000,43,3,FIFA World Cup,2018,[10287],True,events_checked
+7565,2018-06-27,18:00:00.000,43,3,FIFA World Cup,2018,"[4320, 4372, 5539]",True,events_checked
+7568,2018-06-27,18:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7572,2018-06-28,14:00:00.000,43,3,FIFA World Cup,2018,"[3300, 5668]",True,events_checked
+7571,2018-06-28,14:00:00.000,43,3,FIFA World Cup,2018,[2941],True,events_checked
+7570,2018-06-28,18:00:00.000,43,3,FIFA World Cup,2018,[10955],True,events_checked
+7569,2018-06-28,18:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7580,2018-06-30,14:00:00.000,43,3,FIFA World Cup,2018,"[3009, 5503, 5743]",True,events_checked
+7579,2018-06-30,18:00:00.000,43,3,FIFA World Cup,2018,"[5204, 5207]",True,events_checked
+7582,2018-07-01,14:00:00.000,43,3,FIFA World Cup,2018,[5203],True,events_checked
+7581,2018-07-01,18:00:00.000,43,3,FIFA World Cup,2018,"[5463, 5469]",True,events_checked
+7583,2018-07-02,14:00:00.000,43,3,FIFA World Cup,2018,"[4320, 4372, 5539]",True,events_checked
+7584,2018-07-02,18:00:00.000,43,3,FIFA World Cup,2018,[3300],True,events_checked
+7586,2018-07-03,14:00:00.000,43,3,FIFA World Cup,2018,[],False,lineup_checked
+7585,2018-07-03,18:00:00.000,43,3,FIFA World Cup,2018,[10955],True,events_checked
+8649,2018-07-06,14:00:00.000,43,3,FIFA World Cup,2018,[3009],True,events_checked
+8650,2018-07-06,18:00:00.000,43,3,FIFA World Cup,2018,"[4320, 4372]",True,events_checked
+8651,2018-07-07,14:00:00.000,43,3,FIFA World Cup,2018,[10955],True,events_checked
+8652,2018-07-07,18:00:00.000,43,3,FIFA World Cup,2018,"[5463, 5469]",True,events_checked
+8655,2018-07-10,18:00:00.000,43,3,FIFA World Cup,2018,[3009],True,events_checked
+8656,2018-07-11,18:00:00.000,43,3,FIFA World Cup,2018,"[5463, 5469, 10955]",True,events_checked
+8657,2018-07-14,16:00:00.000,43,3,FIFA World Cup,2018,[10955],True,events_checked
+8658,2018-07-15,17:00:00.000,43,3,FIFA World Cup,2018,"[3009, 5463, 5469]",True,events_checked
+15946,2018-08-18,22:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+15956,2018-08-25,22:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+15973,2018-09-02,18:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+15978,2018-09-15,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+15986,2018-09-23,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+15998,2018-09-26,20:00:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16010,2018-09-29,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16023,2018-10-07,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503, 6583]",True,events_checked
+16029,2018-10-20,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503, 6720]",True,events_checked
+16056,2018-11-11,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16073,2018-11-24,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16079,2018-12-02,18:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16086,2018-12-08,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16095,2018-12-16,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16109,2018-12-22,18:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16120,2019-01-06,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16131,2019-01-13,18:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16136,2019-01-20,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16149,2019-01-27,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16157,2019-02-02,18:30:00.000,11,4,La Liga,2018/2019,"[5503, 6583, 6748]",True,events_checked
+16173,2019-02-10,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16182,2019-02-16,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16190,2019-02-23,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503, 6720]",True,events_checked
+16196,2019-03-02,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5463, 5503, 5539, 6399]",True,events_checked
+16205,2019-03-09,18:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16215,2019-03-17,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16231,2019-03-30,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16240,2019-04-02,21:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16248,2019-04-06,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16265,2019-04-20,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16275,2019-04-23,21:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16289,2019-04-27,20:45:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16306,2019-05-12,18:30:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+16317,2019-05-19,16:15:00.000,11,4,La Liga,2018/2019,"[5203, 5503]",True,events_checked
+22912,2019-06-01,21:00:00.000,16,4,Champions League,2018/2019,"[3669, 10955]",True,events_checked
+303666,2019-09-21,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303430,2019-09-24,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303473,2019-10-06,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503, 20033]",True,events_checked
+303700,2019-10-19,13:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303600,2019-10-29,21:15:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303504,2019-11-02,16:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303487,2019-11-09,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303715,2019-11-23,13:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303524,2019-12-01,21:00:00.000,11,42,La Liga,2019/2020,[5503],True,events_checked
+303451,2019-12-07,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303664,2019-12-14,16:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303596,2019-12-18,20:00:00.000,11,42,La Liga,2019/2020,"[5203, 5463, 5503, 5539, 6399, 25104]",True,events_checked
+303517,2019-12-21,16:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303652,2020-01-04,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303610,2020-01-19,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303400,2020-01-25,16:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503, 6583, 6748]",True,events_checked
+303682,2020-02-02,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303707,2020-02-09,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303377,2020-02-15,16:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303731,2020-02-22,16:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303470,2020-03-01,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5463, 5503, 5539, 6399]",True,events_checked
+303479,2020-03-07,18:30:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303548,2020-06-13,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303532,2020-06-16,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303674,2020-06-19,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503, 20033]",True,events_checked
+303493,2020-06-23,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303516,2020-06-27,17:00:00.000,11,42,La Liga,2019/2020,[5503],True,events_checked
+303696,2020-06-30,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303725,2020-07-05,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303615,2020-07-08,22:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303680,2020-07-11,19:30:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303634,2020-07-16,21:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+303421,2020-07-19,17:00:00.000,11,42,La Liga,2019/2020,"[5203, 5503]",True,events_checked
+3773593,2020-09-27,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773466,2020-10-01,21:30:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773672,2020-10-04,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503, 20033]",True,events_checked
+3773587,2020-10-17,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773585,2020-10-24,16:00:00.000,11,90,La Liga,2020/2021,"[5203, 5463, 5503, 5539, 25104]",True,events_checked
+3773386,2020-10-31,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773477,2020-11-07,16:15:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773656,2020-11-21,21:00:00.000,11,90,La Liga,2020/2021,[5503],True,events_checked
+3773547,2020-11-29,14:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773428,2020-12-05,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773660,2020-12-13,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773523,2020-12-16,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773377,2020-12-19,16:15:00.000,11,90,La Liga,2020/2021,"[5203, 5503, 6583]",True,events_checked
+3773571,2020-12-22,22:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773552,2021-01-03,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3764661,2021-01-06,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773565,2021-01-09,18:30:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773403,2021-01-31,21:00:00.000,11,90,La Liga,2020/2021,[5503],True,events_checked
+3773631,2021-02-07,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773526,2021-02-13,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773415,2021-02-21,14:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3764440,2021-02-24,19:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773625,2021-02-27,16:15:00.000,11,90,La Liga,2020/2021,"[5203, 5503, 20033]",True,events_checked
+3773665,2021-03-06,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773369,2021-03-15,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773597,2021-03-21,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773474,2021-04-05,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773497,2021-04-10,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5463, 5503, 5539, 25104]",True,events_checked
+3773661,2021-04-22,22:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773689,2021-04-25,16:15:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773586,2021-04-29,19:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773695,2021-05-02,21:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503, 6583]",True,events_checked
+3773372,2021-05-08,16:15:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773387,2021-05-11,22:00:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3773457,2021-05-16,18:30:00.000,11,90,La Liga,2020/2021,"[5203, 5503]",True,events_checked
+3788741,2021-06-11,21:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788744,2021-06-12,13:00:00.000,55,43,UEFA Euro,2020,[6399],True,events_checked
+3788742,2021-06-12,18:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788743,2021-06-12,19:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788745,2021-06-13,15:00:00.000,55,43,UEFA Euro,2020,"[3441, 5463, 5469, 10955, 11603]",True,events_checked
+3788747,2021-06-13,16:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788746,2021-06-13,21:00:00.000,55,43,UEFA Euro,2020,"[7745, 7829, 7891, 20033]",True,events_checked
+3788748,2021-06-14,15:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788749,2021-06-14,16:00:00.000,55,43,UEFA Euro,2020,[5668],True,events_checked
+3788750,2021-06-14,21:00:00.000,55,43,UEFA Euro,2020,"[6720, 6748]",True,events_checked
+3788752,2021-06-15,18:00:00.000,55,43,UEFA Euro,2020,"[5204, 5207]",True,events_checked
+3788751,2021-06-15,21:00:00.000,55,43,UEFA Euro,2020,"[3009, 8217, 10287]",True,events_checked
+3788753,2021-06-16,13:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788755,2021-06-16,16:00:00.000,55,43,UEFA Euro,2020,[6399],True,events_checked
+3788754,2021-06-16,21:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788758,2021-06-17,13:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788757,2021-06-17,18:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788756,2021-06-17,21:00:00.000,55,43,UEFA Euro,2020,"[7745, 7829, 20033]",True,events_checked
+3788761,2021-06-18,13:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788760,2021-06-18,16:00:00.000,55,43,UEFA Euro,2020,"[3441, 5463, 5469, 11603, 16527]",True,events_checked
+3788759,2021-06-18,21:00:00.000,55,43,UEFA Euro,2020,[10955],True,events_checked
+3788763,2021-06-19,13:00:00.000,55,43,UEFA Euro,2020,[3009],True,events_checked
+3788764,2021-06-19,18:00:00.000,55,43,UEFA Euro,2020,"[5204, 5207, 10287]",True,events_checked
+3788762,2021-06-19,21:00:00.000,55,43,UEFA Euro,2020,"[5668, 6720, 6748]",True,events_checked
+3788765,2021-06-20,16:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788766,2021-06-20,18:00:00.000,55,43,UEFA Euro,2020,[6399],True,events_checked
+3788767,2021-06-21,16:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788770,2021-06-21,18:00:00.000,55,43,UEFA Euro,2020,"[7745, 7829, 7891, 20033]",True,events_checked
+3788768,2021-06-21,19:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788769,2021-06-21,21:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3788772,2021-06-22,21:00:00.000,55,43,UEFA Euro,2020,[10955],True,events_checked
+3788771,2021-06-22,21:00:00.000,55,43,UEFA Euro,2020,"[3441, 5463, 5469, 11603]",True,events_checked
+3788776,2021-06-23,16:00:00.000,55,43,UEFA Euro,2020,[5668],True,events_checked
+3788775,2021-06-23,18:00:00.000,55,43,UEFA Euro,2020,"[5203, 6720, 6748]",True,events_checked
+3788773,2021-06-23,19:00:00.000,55,43,UEFA Euro,2020,"[3009, 5204, 5207, 8217]",True,events_checked
+3788774,2021-06-23,21:00:00.000,55,43,UEFA Euro,2020,[10287],True,events_checked
+3794689,2021-06-26,16:00:00.000,55,43,UEFA Euro,2020,[6399],True,events_checked
+3794685,2021-06-26,19:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3794690,2021-06-27,16:00:00.000,55,43,UEFA Euro,2020,"[7745, 7829]",True,events_checked
+3794687,2021-06-27,19:00:00.000,55,43,UEFA Euro,2020,"[5204, 5207]",True,events_checked
+3794686,2021-06-28,16:00:00.000,55,43,UEFA Euro,2020,"[3441, 5203, 5463, 5469, 6720, 6748, 11603, 16527]",True,events_checked
+3794691,2021-06-28,19:00:00.000,55,43,UEFA Euro,2020,"[3009, 8217]",True,events_checked
+3794688,2021-06-29,18:00:00.000,55,43,UEFA Euro,2020,"[10287, 10955]",True,events_checked
+3794692,2021-06-29,19:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3795108,2021-07-02,16:00:00.000,55,43,UEFA Euro,2020,"[5203, 6720, 6748]",True,events_checked
+3795107,2021-07-02,19:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3795109,2021-07-03,16:00:00.000,55,43,UEFA Euro,2020,[],False,lineup_checked
+3795187,2021-07-03,19:00:00.000,55,43,UEFA Euro,2020,[10955],True,events_checked
+3795220,2021-07-06,19:00:00.000,55,43,UEFA Euro,2020,"[5203, 6748]",True,events_checked
+3795221,2021-07-07,21:00:00.000,55,43,UEFA Euro,2020,[10955],True,events_checked
+3795506,2021-07-11,21:00:00.000,55,43,UEFA Euro,2020,[10955],True,events_checked
+3802696,2021-08-29,20:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 16308]",True,events_checked
+3802752,2021-09-19,20:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 16308]",True,events_checked
+3802809,2021-10-03,13:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 16308]",True,events_checked
+3802902,2021-10-24,18:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3802699,2021-10-29,21:00:00.000,7,108,Ligue 1,2021/2022,"[4320, 4372, 5503]",True,events_checked
+3813314,2021-11-19,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813297,2021-11-20,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802984,2021-11-20,18:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 5245, 5503, 16308, 22097]",True,events_checked
+3813298,2021-11-21,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813270,2021-11-22,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813309,2021-11-23,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813289,2021-11-24,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813296,2021-11-25,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813315,2021-11-26,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813291,2021-11-27,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813277,2021-11-27,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802837,2021-11-28,14:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 16308]",True,events_checked
+3813292,2021-11-28,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813294,2021-11-29,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813317,2021-11-30,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813312,2021-12-01,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802793,2021-12-01,22:05:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5245, 5503, 16308]",True,events_checked
+3813288,2021-12-02,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813280,2021-12-03,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813316,2021-12-04,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813274,2021-12-04,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802685,2021-12-04,22:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5245, 5503, 16308]",True,events_checked
+3813300,2021-12-05,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813268,2021-12-06,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813267,2021-12-07,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813299,2021-12-08,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813284,2021-12-09,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813301,2021-12-10,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813281,2021-12-11,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813285,2021-12-11,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813310,2021-12-12,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802683,2021-12-12,21:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5245, 5503, 10481, 16308]",True,events_checked
+3813290,2021-12-13,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813269,2021-12-14,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813286,2021-12-15,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813287,2021-12-16,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813276,2021-12-17,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813279,2021-12-18,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813272,2021-12-18,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813282,2021-12-19,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813307,2021-12-20,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813306,2021-12-21,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813278,2021-12-22,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802690,2021-12-22,22:00:00.000,7,108,Ligue 1,2021/2022,"[4372, 5245, 5503]",True,events_checked
+3813304,2021-12-23,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813308,2021-12-24,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813275,2021-12-26,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813318,2021-12-27,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813295,2021-12-28,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813303,2021-12-29,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813283,2021-12-30,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813271,2022-01-02,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813311,2022-01-02,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813273,2022-01-03,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813293,2022-01-04,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813264,2022-01-05,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813302,2022-01-06,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813265,2022-01-07,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813266,2022-01-08,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813305,2022-01-09,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817849,2022-01-10,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817850,2022-01-11,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817851,2022-01-12,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817879,2022-01-13,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817890,2022-01-14,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817865,2022-01-18,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817853,2022-01-19,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817876,2022-01-22,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3813313,2022-01-23,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817874,2022-01-23,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802802,2022-01-23,21:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5503, 16308]",True,events_checked
+3817878,2022-01-24,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817867,2022-01-25,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817868,2022-01-26,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817860,2022-01-27,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817875,2022-01-28,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817888,2022-01-29,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817861,2022-01-30,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817871,2022-01-31,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817894,2022-02-01,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817882,2022-02-02,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817864,2022-02-03,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817886,2022-02-04,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817883,2022-02-05,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817852,2022-02-06,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802907,2022-02-06,21:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5245, 5503, 16308]",True,events_checked
+3817896,2022-02-07,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817884,2022-02-08,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817895,2022-02-09,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817881,2022-02-10,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817869,2022-02-11,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802795,2022-02-11,22:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5245, 5503, 16308, 28914]",True,events_checked
+3817873,2022-02-12,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817862,2022-02-13,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817902,2022-02-14,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817848,2022-02-15,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817880,2022-02-16,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817901,2022-02-17,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817877,2022-02-18,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817855,2022-02-19,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817863,2022-02-19,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802839,2022-02-19,22:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 22097]",True,events_checked
+3817900,2022-02-20,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817872,2022-02-21,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817885,2022-02-22,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817897,2022-02-23,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817892,2022-02-24,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817859,2022-02-25,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817858,2022-02-26,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817898,2022-02-26,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802709,2022-02-26,22:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5503]",True,events_checked
+3817854,2022-02-27,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817893,2022-02-28,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817857,2022-03-01,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817866,2022-03-02,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817889,2022-03-03,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817899,2022-03-04,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817891,2022-03-05,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817887,2022-03-05,18:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802805,2022-03-05,22:00:00.000,7,108,Ligue 1,2021/2022,"[4320, 4372, 5503]",True,events_checked
+3817870,2022-03-06,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3817856,2022-03-07,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3827337,2022-03-11,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3827338,2022-03-12,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802904,2022-03-13,14:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 16308]",True,events_checked
+3827335,2022-03-15,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3827336,2022-03-16,14:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3827767,2022-03-20,16:00:00.000,1238,108,Indian Super league,2021/2022,[],False,lineup_checked
+3802818,2022-04-03,20:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503, 16308]",True,events_checked
+3803000,2022-04-09,21:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 5245, 5503]",True,events_checked
+3802983,2022-04-17,18:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3802676,2022-04-23,21:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3802643,2022-04-29,21:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3802930,2022-05-08,20:45:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3802665,2022-05-14,21:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4372, 5245, 5503]",True,events_checked
+3802948,2022-05-21,21:00:00.000,7,108,Ligue 1,2021/2022,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3837650,2022-08-06,21:00:00.000,7,235,Ligue 1,2022/2023,"[4320, 4372, 5245, 5503, 6720, 16308]",True,events_checked
+3837659,2022-08-13,21:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6720, 16308]",True,events_checked
+3837662,2022-08-21,20:45:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6720, 16308]",True,events_checked
+3837680,2022-08-28,20:45:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6720, 8776, 16308]",True,events_checked
+3837683,2022-08-31,21:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503]",True,events_checked
+3837695,2022-09-03,21:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837706,2022-09-10,17:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837717,2022-09-18,20:45:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837727,2022-10-01,21:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837747,2022-10-16,20:45:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837752,2022-10-21,21:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837771,2022-10-29,17:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 4372, 5245, 5503, 6583, 6720]",True,events_checked
+3837785,2022-11-13,14:00:00.000,7,235,Ligue 1,2022/2023,"[3009, 4320, 5245, 5503, 6583, 6720]",True,events_checked

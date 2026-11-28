@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+.tools/
+tmp/
+output/reproduction/
+output/pdf/verification_visuelle/
+*.log
+*.aux
+*.out
+
+# Local media and generated bundles
+photos_*/
+output/*.zip
+.vscode/
+
+# Reproducible derived tables (no source videos)
+!data/processed/penalties.csv
+!data/processed/comparison.csv
+!data/processed/expanded_history/
+data/processed/expanded_history/*
+!data/processed/expanded_history/*.csv
+!data/processed/body_cue_comparison/
+data/processed/body_cue_comparison/*
+!data/processed/body_cue_comparison/*.csv
+!data/processed/decision_tree/
+data/processed/decision_tree/*
+!data/processed/decision_tree/*.csv

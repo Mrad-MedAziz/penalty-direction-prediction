@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guided ankle example</title>
+<style>
+body{font:16px system-ui;margin:24px;background:#f5f5f2;color:#222}
+main{max-width:1400px;margin:auto}h1{font-size:24px}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0}
+button,input{font:inherit}button{padding:8px 14px;cursor:pointer}
+canvas{width:100%;height:auto;display:block;cursor:crosshair;background:#ddd}
+table{border-collapse:collapse;margin-top:16px;background:white}
+td,th{padding:8px 16px;border:1px solid #ccc;text-align:left}
+#status{min-height:24px}input[type=text]{padding:8px;max-width:180px}
+</style>
+<main>
+<h1>Guided ankle example — sequence 3</h1>
+<p><strong>Provisional points:</strong> these ankle estimates come from the published pose dataset (Li and Pifer, DOI 10.17632/brx9bsxnpx.1), not new manual measurements. They need visual checking. Left/right refer to the player. Heel and toe points are not supplied or guessed.</p>
+<label>Example photo <select id="demo"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option><option value="4">5</option></select></label>
+<p id="measurement"></p>
+<p>Open an original photo, then click to place points. Name a point before clicking, for example “left shoulder”. X points right and Y points up. All coordinates use original image pixels.</p>
+<div class="controls">
+<label>Photo <input id="file" type="file" accept="image/*"></label>
+<label>Point name <input id="label" type="text" placeholder="e.g. left shoulder"></label>
+<button id="undo" disabled>Undo last point</button>
+<button id="clear" disabled>Clear points</button>
+<button id="export" disabled>Export points CSV</button>
+</div>
+<p id="status" role="status">Choose a photo to begin. Images stay on your computer.</p>
+<canvas id="canvas" width="1280" height="720" aria-label="Photo with centre axes; click to place a point"></canvas>
+<table><thead><tr><th>Point</th><th>Pixel u</th><th>Pixel v</th><th>Centred x</th><th>Centred y</th></tr></thead><tbody id="rows"></tbody></table>
+<p>Avoid measuring from a photo that already has drawn axes. Changing the photo clears the points; export them first. Coordinates describe the 2D image, not physical distances on the pitch.</p>
+</main>
+<script>
+const canvas=document.getElementById('canvas'),ctx=canvas.getContext('2d');
+const status=document.getElementById('status'),rows=document.getElementById('rows');
+const file=document.getElementById('file'),nameInput=document.getElementById('label');
+let photo=null,filename='',points=[];
+
+function redraw(){
+  if(!photo)return;
+  const w=canvas.width,h=canvas.height,cx=w/2,cy=h/2;
+  ctx.clearRect(0,0,w,h);ctx.drawImage(photo,0,0);
+  const scale=Math.max(1,w/1280);
+  ctx.strokeStyle='#ff3b30';ctx.fillStyle='#ff3b30';ctx.lineWidth=2*scale;
+  ctx.beginPath();ctx.moveTo(0,cy);ctx.lineTo(w,cy);ctx.moveTo(cx,h);ctx.lineTo(cx,0);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(w,cy);ctx.lineTo(w-16*scale,cy-8*scale);ctx.lineTo(w-16*scale,cy+8*scale);ctx.closePath();ctx.fill();
+  ctx.beginPath();ctx.moveTo(cx,0);ctx.lineTo(cx-8*scale,16*scale);ctx.lineTo(cx+8*scale,16*scale);ctx.closePath();ctx.fill();
+  ctx.font=`${20*scale}px sans-serif`;ctx.fillText('X',w-30*scale,cy-15*scale);ctx.fillText('Y',cx+15*scale,25*scale);ctx.fillText('O',cx+8*scale,cy+24*scale);
+  const left=points.find(p=>p.name==='Left ankle');
+  const right=points.find(p=>p.name==='Right ankle');
+  const measurement=document.getElementById('measurement');
+  if(left&&right){
+    const dx=right.u-left.u,dy=left.v-right.v;
+    const distance=Math.hypot(dx,dy),angle=Math.atan2(dy,dx)*180/Math.PI;
+    measurement.textContent=`Left-to-right ankle vector: (${dx.toFixed(1)}, ${dy.toFixed(1)}) pixels. Ankle separation: ${distance.toFixed(1)} pixels. Ankle-line angle to +X: ${angle.toFixed(1)}°. This is NOT foot orientation or a calibrated body angle.`;
+    ctx.strokeStyle='#00ffff';ctx.lineWidth=2*scale;
+    ctx.beginPath();ctx.moveTo(left.u,left.v);ctx.lineTo(right.u,right.v);ctx.stroke();
+  }else measurement.textContent='Two named ankle points are needed for the demonstration.';
+  rows.replaceChildren();
+  points.forEach(p=>{
+    ctx.beginPath();ctx.arc(p.u,p.v,5*scale,0,Math.PI*2);ctx.fillStyle='#00ffff';ctx.fill();
+    ctx.strokeStyle='#000';ctx.lineWidth=1*scale;ctx.stroke();
+    ctx.lineWidth=4*scale;ctx.strokeText(p.name,p.u+10*scale,p.v-10*scale);ctx.fillText(p.name,p.u+10*scale,p.v-10*scale);
+    const row=document.createElement('tr');
+    [p.name,p.u,p.v,p.u-cx,cy-p.v].forEach(value=>{
+      const cell=document.createElement('td');
+      if(typeof value==='string'){
+        const input=document.createElement('input');input.type='text';input.value=p.name;
+        input.setAttribute('aria-label','Point name');
+        input.addEventListener('change',()=>{
+          p.name=input.value.trim()||p.name;redraw();
+        });
+        cell.appendChild(input);
+      }else cell.textContent=value.toFixed(1);
+      row.appendChild(cell);
+    });rows.appendChild(row);
+  });
+  ['undo','clear','export'].forEach(id=>document.getElementById(id).disabled=!points.length);
+  status.textContent=`${filename} — ${w} × ${h} pixels. Origin: (${cx}, ${cy}). ${points.length} point(s).`;
+}
+
+file.addEventListener('change',()=>{
+  const selected=file.files[0];if(!selected)return;
+  if(points.length&&!confirm('Changing the photo will clear your points. Continue?')){file.value='';return;}
+  const url=URL.createObjectURL(selected),nextPhoto=new Image();
+  nextPhoto.onload=()=>{
+    photo=nextPhoto;filename=selected.name;points=[];
+    canvas.width=photo.naturalWidth;canvas.height=photo.naturalHeight;
+    URL.revokeObjectURL(url);redraw();
+  };
+  nextPhoto.onerror=()=>{URL.revokeObjectURL(url);status.textContent='Could not open this image. Try a JPG or PNG.';};
+  nextPhoto.src=url;
+});
+
+canvas.addEventListener('click',event=>{
+  if(!photo)return;
+  const rect=canvas.getBoundingClientRect();
+  const u=(event.clientX-rect.left)*canvas.width/rect.width;
+  const v=(event.clientY-rect.top)*canvas.height/rect.height;
+  points.push({name:nameInput.value.trim()||`P${points.length+1}`,u,v});
+  nameInput.value='';redraw();
+});
+document.getElementById('undo').onclick=()=>{points.pop();redraw();};
+document.getElementById('clear').onclick=()=>{if(confirm('Clear all points on this photo?')){points=[];redraw();}};
+document.getElementById('export').onclick=()=>{
+  const csvCell=value=>{
+    let text=String(value);
+    if(/^[=+@\t\r]/.test(text))text="'"+text;
+    return '"'+text.replaceAll('"','""')+'"';
+  };
+  const data=[['image','point','pixel_u','pixel_v','x','y','image_width','image_height'],
+    ...points.map(p=>[filename,p.name,p.u,p.v,p.u-canvas.width/2,canvas.height/2-p.v,canvas.width,canvas.height])];
+  const blob=new Blob([data.map(r=>r.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});
+  const url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;
+  link.download=filename.replace(/\.[^.]+$/,'')+'_points.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+
+const examples=[{"src": "photos_orientation/sequence_03/photo_01.jpg", "markers": [{"name": "Left ankle", "u": 420.273468, "v": 539.7227783}, {"name": "Right ankle", "u": 423.8427124, "v": 565.6201782}]}, {"src": "photos_orientation/sequence_03/photo_02.jpg", "markers": [{"name": "Left ankle", "u": 405.8054504, "v": 544.288147}, {"name": "Right ankle", "u": 371.9749756, "v": 539.2202759}]}, {"src": "photos_orientation/sequence_03/photo_03.jpg", "markers": [{"name": "Left ankle", "u": 333.9839172, "v": 576.4981079}, {"name": "Right ankle", "u": 348.6187744, "v": 527.6034546}]}, {"src": "photos_orientation/sequence_03/photo_04.jpg", "markers": [{"name": "Left ankle", "u": 246.2271576, "v": 565.8045654}, {"name": "Right ankle", "u": 285.3619385, "v": 527.4696045}]}, {"src": "photos_orientation/sequence_03/photo_05.jpg", "markers": [{"name": "Left ankle", "u": 161.0598755, "v": 568.3267822}, {"name": "Right ankle", "u": 208.232254, "v": 544.8019409}]}];
+
+function loadDemo(index){
+  const example=examples[index],next=new Image();
+  next.onload=()=>{
+    photo=next;filename=`sequence_03_photo_${Number(index)+1}.jpg`;
+    points=example.markers.map(p=>({...p}));
+    canvas.width=next.naturalWidth;canvas.height=next.naturalHeight;redraw();
+  };
+  next.onerror=()=>{status.textContent='Keep this HTML file in the project folder so its example photos can load.';};
+  next.src=example.src;
+}
+document.getElementById('demo').addEventListener('change',event=>{
+  if(confirm('Load the next example? Export any edited points first.'))loadDemo(Number(event.target.value));
+});
+loadDemo(0);
+</script>
+</html>

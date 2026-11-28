@@ -1,0 +1,10 @@
+family,cue_group,correct,total,accuracy_percent
+decision_tree,torso_only,15,33,45.45454545454545
+logistic_regression,torso_only,16,33,48.484848484848484
+decision_tree,pelvis_projection_only,13,33,39.39393939393939
+logistic_regression,pelvis_projection_only,11,33,33.33333333333333
+decision_tree,supporting_leg_only,10,33,30.303030303030305
+logistic_regression,supporting_leg_only,14,33,42.42424242424242
+decision_tree,combined,13,33,39.39393939393939
+logistic_regression,combined,12,33,36.36363636363637
+majority,none,17,33,51.515151515151516

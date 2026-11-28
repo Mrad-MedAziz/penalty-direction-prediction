@@ -1,0 +1,42 @@
+{
+  "protected_files_verified": 1478,
+  "pilot_rows": 64,
+  "pilot_accuracy": {
+    "baseline_one_prediction": {
+      "correct": 7,
+      "total": 13,
+      "accuracy_percent": 53.84615384615385
+    },
+    "baseline_two_prediction": {
+      "correct": 6,
+      "total": 13,
+      "accuracy_percent": 46.15384615384615
+    }
+  },
+  "enriched_accuracy": {
+    "baseline_one_prediction": {
+      "correct": 14,
+      "total": 21,
+      "accuracy_percent": 66.66666666666666
+    },
+    "baseline_two_prediction": {
+      "correct": 12,
+      "total": 21,
+      "accuracy_percent": 57.14285714285714
+    }
+  },
+  "paired_13_enriched": {
+    "baseline_one_prediction": {
+      "correct": 8,
+      "total": 13,
+      "accuracy_percent": 61.53846153846154
+    },
+    "baseline_two_prediction": {
+      "correct": 8,
+      "total": 13,
+      "accuracy_percent": 61.53846153846154
+    }
+  },
+  "pose_results": "provisional; quality audit failed; not validated",
+  "closure_date": "2026-11-28"
+}
