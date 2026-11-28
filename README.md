@@ -1,6 +1,6 @@
 # Penalty Direction Prediction
 
-Personal exploratory study, version 1 completed on 28 November 2026.
+Personal exploratory study. Pilot version 1 completed on 28 November 2026. The repository remains open to updates if additional data or better-validated measurements become available.
 
 **Research question:** does a player's penalty-direction history predict the next attempt better than the population history available at the same time? A secondary component explores the feasibility of measuring body cues before ball contact.
 
@@ -13,6 +13,8 @@ Start with the [research objective](OBJECTIVE.md) and the [final report](output/
 | Tournament only, 13 attempts | 7/13 | 6/13 |
 | Enriched history, same 13 attempts | 8/13 | 8/13 |
 | Enriched history, 21 attempts | 14/21 | 12/21 |
+
+The population baseline predicted Left on all 21 evaluated attempts, so its score equals the share of Left outcomes.
 
 The 21 attempts come from 12 players, with selective historical coverage. These are descriptive results. Body-cue model scores are **provisional following a failed pose-quality audit** and do not validate biomechanical prediction. Actual foot orientation and foot-to-ball distance have not received a validated quantitative evaluation.
 
