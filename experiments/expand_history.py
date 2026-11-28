@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / 'data/raw/expanded_history'
 OUT = ROOT / 'data/processed/expanded_history'
 START, END = '2018-01-01', '2022-11-19'
+SOURCE_COMMIT = '4b73468fc5b0f1950f9f66fada70ad3a4f9327cb'
 
 
 def get_json(url):
@@ -74,8 +75,10 @@ def main():
     source_path = RAW / 'source.json'
     if source_path.exists():
         commit = json.loads(source_path.read_text())['commit']
+        if commit != SOURCE_COMMIT:
+            raise ValueError('Cached source revision differs from the published protocol')
     else:
-        commit = get_json('https://api.github.com/repos/statsbomb/open-data/commits/master')['sha']
+        commit = SOURCE_COMMIT
         source_path.write_text(json.dumps({'commit': commit, 'start': START, 'end': END}, indent=2))
     print(f'Source commit: {commit}; fixed window {START} to {END}', flush=True)
     competitions = source_json(commit, 'competitions.json')

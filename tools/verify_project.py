@@ -1,5 +1,6 @@
 """Verify final historical evidence and preserve source/annotation integrity."""
 from pathlib import Path
+import argparse
 import ast
 import hashlib
 import json
@@ -13,11 +14,24 @@ REPORTS = ROOT / 'reports'
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--skip-media-audit', action='store_true',
+                        help='Reproduce published CSV results without private local media')
+    parser.add_argument('--output-dir', type=Path, default=REPORTS,
+                        help='Where to write regenerated summary files')
+    args = parser.parse_args()
+    report_dir = args.output_dir
+    report_dir.mkdir(parents=True, exist_ok=True)
     protected = json.loads((REPORTS / 'protected_files_before_cleanup.json').read_text())
-    for record in protected:
-        path = ROOT / record['path']
-        assert path.is_file(), path
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == record['sha256'], path
+    verified_count = 0
+    if not args.skip_media_audit:
+        for record in protected:
+            path = ROOT / record['path']
+            if not path.is_file():
+                raise SystemExit(f'Missing local media: {path.relative_to(ROOT)}. '
+                                 'For the public checkout, use --skip-media-audit.')
+            assert hashlib.sha256(path.read_bytes()).hexdigest() == record['sha256'], path
+            verified_count += 1
 
     pilot = pd.read_csv(ROOT / 'data/processed/penalties.csv')
     assert len(pilot) == 64 and pilot.id.is_unique
@@ -73,7 +87,7 @@ def main():
                          'accuracy_percent': float(row.accuracy_percent),
                          'status': 'PROVISIONAL_SOURCE_POSE_AUDIT_FAILED',
                          'interpretation': 'Includes wrong/unverifiable poses; not validated taker-cue evidence'})
-    pd.DataFrame(rows).to_csv(REPORTS / 'resultats_finaux.csv', index=False)
+    pd.DataFrame(rows).to_csv(report_dir / 'resultats_finaux.csv', index=False)
     status = [
         ('historical_pilot', 'closed_reproduced', '64 penalties; paired comparison on 13'),
         ('historical_extension', 'closed_reproduced', '158 historical penalties; comparison on 21'),
@@ -83,12 +97,13 @@ def main():
         ('toe_orientation_and_ball_distance', 'not_completed', 'Insufficient verified landmarks across dataset'),
     ]
     pd.DataFrame(status, columns=['experiment', 'status', 'scope']).to_csv(
-        REPORTS / 'etat_des_experiences.csv', index=False)
-    summary = {'protected_files_verified': len(protected), 'pilot_rows': 64,
+        report_dir / 'etat_des_experiences.csv', index=False)
+    summary = {'protected_files_verified': verified_count,
+               'media_audit': 'skipped' if args.skip_media_audit else 'passed', 'pilot_rows': 64,
                'pilot_accuracy': p, 'enriched_accuracy': e, 'paired_13_enriched': paired,
                'pose_results': 'provisional; quality audit failed; not validated',
                'closure_date': '2026-11-28'}
-    (REPORTS / 'verification.json').write_text(json.dumps(summary, indent=2))
+    (report_dir / 'verification.json').write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
 
 

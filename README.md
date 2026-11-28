@@ -1,4 +1,4 @@
-# Goalkeeper Project
+# Penalty Direction Prediction
 
 Étude pilote personnelle, version 1 clôturée le 28 novembre 2026.
 
@@ -26,10 +26,10 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pytest -q
 python run_pilot.py --from-csv data/processed/penalties.csv --output-dir output/reproduction/pilot
-python -m tools.verify_project
+python -m tools.verify_project --skip-media-audit --output-dir output/reproduction/verification
 ```
 
-La reproduction sur les CSV sauvegardés ne nécessite pas de réseau. Le vérificateur contrôle aussi les empreintes des 1 478 fichiers sources, photos et annotations de l'espace de travail complet ; une archive légère sans ces médias ne peut pas effectuer ce contrôle intégral. `requirements-lock.txt` décrit l'environnement installé à la clôture, y compris les outils optionnels de rapport.
+La reproduction sur les CSV sauvegardés ne nécessite pas de réseau. La commande ci-dessus reproduit les scores à partir des CSV publiés et signale explicitement que l'audit des médias est ignoré. Dans l'espace de travail complet uniquement, `python -m tools.verify_project` contrôle aussi les empreintes des 1 478 fichiers sources, photos et annotations. Les vidéos, les photos et les caches restent locaux ; les outils d'annotation ne fonctionnent qu'avec ces médias. `requirements-lock.txt` décrit l'environnement installé à la clôture, y compris les outils optionnels de rapport.
 
 Pour récupérer à nouveau les événements du pilote : `python run_pilot.py`. Cette commande nécessite le réseau et écrit dans `data/processed`. Pour relancer l'extension : `python -m experiments.expand_history` ; consulter d'abord son protocole dans `docs/protocols`.
 
@@ -51,7 +51,7 @@ Les pages d'annotation HTML restent à la racine pour préserver leurs liens ver
 
 ```bash
 python -m pip install -r requirements-report.txt
-python -m tools.install_tectonic
+python -m tools.install_tectonic  # installateur fourni pour macOS uniquement
 python -m tools.build_report
 ```
 
@@ -59,8 +59,16 @@ Un Tectonic déjà installé dans le PATH convient aussi. La première compilati
 
 ## Sources et contributions
 
-StatsBomb Open Data : https://github.com/statsbomb/open-data. Extension épinglée au commit `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`.
+Données fournies par **StatsBomb Open Data** : https://github.com/statsbomb/open-data.
+
+<img src="https://raw.githubusercontent.com/statsbomb/open-data/master/img/SB%20-%20Icon%20Lockup%20-%20Colour%20positive.png" alt="StatsBomb" width="200">
+
+Conditions de la source : https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf. Les données dérivées restent soumises aux conditions de leur source ; elles ne sont pas présentées comme des données créées dans ce projet.
+
+Extension épinglée au commit `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`.
 
 Li et Pifer, *EPL Penalty Kick Data Recorded by a Computer Vision Model*, v1 : https://doi.org/10.17632/brx9bsxnpx.1. Respecter les licences et les droits distincts des vidéos tierces.
 
 Questions, hypothèses, annotations et développement discuté par Mohamed Aziz Mrad ; assistance IA pour l'implémentation, les analyses, les contrôles et la rédaction. Les poses automatiques proviennent du jeu publié, sans entraînement d'un détecteur dans ce projet.
+
+Le rapport décrit les commandes de contrôle utilisées dans l’espace de travail complet ; pour un clone GitHub sans médias, utiliser la commande `--skip-media-audit` ci-dessus.
