@@ -1,4 +1,4 @@
-"""Compare predictions after documenting your evaluation choices."""
+"""Build available histories and compare population and individual baselines."""
 
 import pandas as pd
 from src.baselines import predict_baseline_one, predict_baseline_two
@@ -8,7 +8,10 @@ def add_previous_penalties(penalties):
 
     Out, missing directions, and missing player IDs do not enter history.
     Their previous_penalties value is left empty.
-    Input order is supplied by the main script and penalty extraction.
+    The caller must sort chronologically by (match_date, kick_off, match_id,
+    index) when these columns are present, and supply unique pandas row labels.
+    baseline_one_prediction is the population baseline; baseline_two_prediction
+    is the individual baseline. This function does not sort the input.
     """
     penalties = penalties.copy()
     penalties["baseline_one_prediction"] = None

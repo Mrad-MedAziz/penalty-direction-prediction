@@ -21,7 +21,7 @@ def estimate_direction(location, end_location):
 def classify_direction(y_goal, left_boundary, right_boundary):
     """Return Left, Center, Right, Out, or None for an unavailable estimate.
 
-    Pass 38.95 and 41.05 for your chosen centre zone (about +/-0.96 m).
+    The configured centre zone is 38.95 to 41.05 (about +/-0.96 m).
     Centre includes both boundaries. Out means wide, not above the crossbar.
     """
     if y_goal is None or not isfinite(y_goal):

@@ -1,0 +1,565 @@
+{
+  "evaluated_attempts": 21,
+  "evaluated_players": 12,
+  "outcome_counts": {
+    "Left": 14,
+    "Center": 2,
+    "Right": 5
+  },
+  "population_prediction_counts": {
+    "Left": 21,
+    "Center": 0,
+    "Right": 0
+  },
+  "historical_scores": {
+    "pilot": {
+      "population": {
+        "correct": 7,
+        "total": 13,
+        "accuracy_percent": 53.84615384615385
+      },
+      "individual": {
+        "correct": 6,
+        "total": 13,
+        "accuracy_percent": 46.15384615384615
+      }
+    },
+    "enriched_same_pilot_ids": {
+      "population": {
+        "correct": 8,
+        "total": 13,
+        "accuracy_percent": 61.53846153846154
+      },
+      "individual": {
+        "correct": 8,
+        "total": 13,
+        "accuracy_percent": 61.53846153846154
+      }
+    },
+    "enriched": {
+      "population": {
+        "correct": 14,
+        "total": 21,
+        "accuracy_percent": 66.66666666666666
+      },
+      "individual": {
+        "correct": 12,
+        "total": 21,
+        "accuracy_percent": 57.14285714285714
+      }
+    }
+  },
+  "paired_correctness": {
+    "population_only_correct": 6,
+    "individual_only_correct": 4,
+    "both_correct": 8,
+    "neither_correct": 3,
+    "prediction_disagreements": 11,
+    "discordant_correctness_pairs": 10,
+    "prediction_disagreements_both_wrong": 1
+  },
+  "nominal_inference": {
+    "caveat": "Nominal and exploratory only: attempts are clustered by player and share history; independence assumptions do not hold. These are not cluster-adjusted intervals or a cluster-adjusted significance test.",
+    "nominal_exact_two_sided_mcnemar_p": 0.75390625,
+    "nominal_95_percent_wilson": {
+      "population": [
+        0.45373451974255247,
+        0.8280524739491653
+      ],
+      "individual": [
+        0.36546554369306716,
+        0.7553003107462404
+      ]
+    }
+  },
+  "players": [
+    {
+      "player_id": 5503,
+      "player": "Lionel Andrés Messi Cuccittini",
+      "attempts": 7,
+      "population": {
+        "correct": 3,
+        "total": 7,
+        "accuracy_percent": 42.857142857142854
+      },
+      "individual": {
+        "correct": 4,
+        "total": 7,
+        "accuracy_percent": 57.14285714285714
+      },
+      "min_prior_penalties": 16,
+      "max_prior_penalties": 22
+    },
+    {
+      "player_id": 3009,
+      "player": "Kylian Mbappé Lottin",
+      "attempts": 3,
+      "population": {
+        "correct": 3,
+        "total": 3,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 3,
+        "total": 3,
+        "accuracy_percent": 100.0
+      },
+      "min_prior_penalties": 6,
+      "max_prior_penalties": 8
+    },
+    {
+      "player_id": 10955,
+      "player": "Harry Kane",
+      "attempts": 2,
+      "population": {
+        "correct": 2,
+        "total": 2,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 2,
+        "total": 2,
+        "accuracy_percent": 100.0
+      },
+      "min_prior_penalties": 6,
+      "max_prior_penalties": 7
+    },
+    {
+      "player_id": 5207,
+      "player": "Cristiano Ronaldo dos Santos Aveiro",
+      "attempts": 1,
+      "population": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "min_prior_penalties": 5,
+      "max_prior_penalties": 5
+    },
+    {
+      "player_id": 28263,
+      "player": "Gonzalo Ariel Montiel",
+      "attempts": 1,
+      "population": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "min_prior_penalties": 1,
+      "max_prior_penalties": 1
+    },
+    {
+      "player_id": 16308,
+      "player": "Leandro Daniel Paredes",
+      "attempts": 1,
+      "population": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "min_prior_penalties": 1,
+      "max_prior_penalties": 1
+    },
+    {
+      "player_id": 5463,
+      "player": "Luka Modrić",
+      "attempts": 1,
+      "population": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "min_prior_penalties": 4,
+      "max_prior_penalties": 4
+    },
+    {
+      "player_id": 5469,
+      "player": "Marcelo Brozović",
+      "attempts": 1,
+      "population": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "individual": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "min_prior_penalties": 1,
+      "max_prior_penalties": 1
+    },
+    {
+      "player_id": 4320,
+      "player": "Neymar da Silva Santos Junior",
+      "attempts": 1,
+      "population": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "individual": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "min_prior_penalties": 6,
+      "max_prior_penalties": 6
+    },
+    {
+      "player_id": 3441,
+      "player": "Nikola Vlašić",
+      "attempts": 1,
+      "population": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "individual": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "min_prior_penalties": 1,
+      "max_prior_penalties": 1
+    },
+    {
+      "player_id": 5668,
+      "player": "Robert Lewandowski",
+      "attempts": 1,
+      "population": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 0,
+        "total": 1,
+        "accuracy_percent": 0.0
+      },
+      "min_prior_penalties": 1,
+      "max_prior_penalties": 1
+    },
+    {
+      "player_id": 5203,
+      "player": "Sergio Busquets i Burgos",
+      "attempts": 1,
+      "population": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "individual": {
+        "correct": 1,
+        "total": 1,
+        "accuracy_percent": 100.0
+      },
+      "min_prior_penalties": 1,
+      "max_prior_penalties": 1
+    }
+  ],
+  "post_hoc_exploratory_subgroups": {
+    "exactly_one_prior_penalty": {
+      "attempts": 6,
+      "population": {
+        "correct": 4,
+        "total": 6,
+        "accuracy_percent": 66.66666666666666
+      },
+      "individual": {
+        "correct": 2,
+        "total": 6,
+        "accuracy_percent": 33.33333333333333
+      }
+    },
+    "shootout_period_5": {
+      "attempts": 9,
+      "population": {
+        "correct": 7,
+        "total": 9,
+        "accuracy_percent": 77.77777777777779
+      },
+      "individual": {
+        "correct": 4,
+        "total": 9,
+        "accuracy_percent": 44.44444444444444
+      }
+    },
+    "other_periods": {
+      "attempts": 12,
+      "population": {
+        "correct": 7,
+        "total": 12,
+        "accuracy_percent": 58.333333333333336
+      },
+      "individual": {
+        "correct": 8,
+        "total": 12,
+        "accuracy_percent": 66.66666666666666
+      }
+    },
+    "excluding_messi_mbappe_from_scoring_only": {
+      "attempts": 11,
+      "population": {
+        "correct": 8,
+        "total": 11,
+        "accuracy_percent": 72.72727272727273
+      },
+      "individual": {
+        "correct": 5,
+        "total": 11,
+        "accuracy_percent": 45.45454545454545
+      }
+    }
+  },
+  "available_history_composition": {
+    "rule": "Eligible earlier days plus earlier event indices in the same match; other same-day matches excluded.",
+    "historical_window": [
+      "2018-01-01",
+      "2022-11-19"
+    ],
+    "counts_are_per_evaluated_attempt_not_disjoint_samples": true,
+    "distinct_historical_attempts_used_across_evaluated_rows": 153,
+    "distinct_earlier_world_cup_attempts_used_across_evaluated_rows": 60,
+    "per_attempt": [
+      {
+        "id": "87e2e8be-e11d-43d6-b9fd-fab92bf1bfb1",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 3,
+        "player_prior_penalties": 16
+      },
+      {
+        "id": "f539cd95-0c8f-4704-952b-e0a35bf7993e",
+        "player": "Cristiano Ronaldo dos Santos Aveiro",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 8,
+        "player_prior_penalties": 5
+      },
+      {
+        "id": "bbf37035-eac8-4277-8e3a-39c6acf669e1",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 12,
+        "player_prior_penalties": 17
+      },
+      {
+        "id": "36c25c99-7fd8-41f4-9467-18c23d474d37",
+        "player": "Robert Lewandowski",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 14,
+        "player_prior_penalties": 1
+      },
+      {
+        "id": "54be1e85-59c1-43cd-8da4-26db10dcd2b7",
+        "player": "Marcelo Brozović",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 18,
+        "player_prior_penalties": 1
+      },
+      {
+        "id": "ba9547df-81eb-4cc8-acc3-63ebec6f2c39",
+        "player": "Neymar da Silva Santos Junior",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 15,
+        "player_prior_penalties": 6
+      },
+      {
+        "id": "2dbf7685-1e38-42ea-9033-edf9f79d57f1",
+        "player": "Sergio Busquets i Burgos",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 29,
+        "player_prior_penalties": 1
+      },
+      {
+        "id": "fa03f25f-dc8f-4856-a012-e9cf31849764",
+        "player": "Nikola Vlašić",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 31,
+        "player_prior_penalties": 1
+      },
+      {
+        "id": "cddfb07e-935a-4003-8ff0-418c07b68f41",
+        "player": "Luka Modrić",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 35,
+        "player_prior_penalties": 4
+      },
+      {
+        "id": "dc11fa36-49c6-41db-a883-9991c8711696",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 31,
+        "player_prior_penalties": 18
+      },
+      {
+        "id": "256dea09-d28e-452b-81e7-1aaf72ffc7d7",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 33,
+        "player_prior_penalties": 19
+      },
+      {
+        "id": "b740db70-9fad-40ed-8069-5e3d26521a44",
+        "player": "Harry Kane",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 48,
+        "player_prior_penalties": 6
+      },
+      {
+        "id": "7559464d-104b-4f53-b4f6-1f71e069fb0d",
+        "player": "Harry Kane",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 49,
+        "player_prior_penalties": 7
+      },
+      {
+        "id": "09340406-31db-4236-8bf0-11900a1f269b",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 50,
+        "player_prior_penalties": 20
+      },
+      {
+        "id": "6d527ebc-a948-4cd8-ac82-daced35bb715",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 51,
+        "player_prior_penalties": 21
+      },
+      {
+        "id": "6cc0d5e2-6999-4006-8a7a-34de4cbe3ffd",
+        "player": "Kylian Mbappé Lottin",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 52,
+        "player_prior_penalties": 6
+      },
+      {
+        "id": "d9b92dbd-4fea-4f48-b2fb-d7222eab2dbd",
+        "player": "Kylian Mbappé Lottin",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 53,
+        "player_prior_penalties": 7
+      },
+      {
+        "id": "d0f76056-0d67-4aae-b44a-83bef0b1cf27",
+        "player": "Kylian Mbappé Lottin",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 54,
+        "player_prior_penalties": 8
+      },
+      {
+        "id": "2a15edb5-2a54-41d5-afe9-87e447389b18",
+        "player": "Lionel Andrés Messi Cuccittini",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 55,
+        "player_prior_penalties": 22
+      },
+      {
+        "id": "bcc6d4ae-f71c-4566-bf2d-c12f910eb526",
+        "player": "Leandro Daniel Paredes",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 58,
+        "player_prior_penalties": 1
+      },
+      {
+        "id": "66eaf262-999f-4953-a924-f1b596de4dbf",
+        "player": "Gonzalo Ariel Montiel",
+        "historical_eligible": 153,
+        "earlier_world_cup_eligible": 60,
+        "player_prior_penalties": 1
+      }
+    ]
+  },
+  "la_liga_shares": {
+    "selected_historical_matches": {
+      "numerator": 121,
+      "denominator": 242,
+      "percent": 50.0
+    },
+    "all_historical_penalties": {
+      "numerator": 35,
+      "denominator": 158,
+      "percent": 22.151898734177212
+    },
+    "eligible_historical_penalties": {
+      "numerator": 35,
+      "denominator": 153,
+      "percent": 22.875816993464053
+    },
+    "selected_matches_containing_a_penalty": {
+      "numerator": 69,
+      "denominator": 242,
+      "percent": 28.512396694214875
+    },
+    "candidate_matches": 392
+  },
+  "source_label_counts": {
+    "pilot": {
+      "attempts": 64,
+      "eligible": 61,
+      "end_x_below_120": 15,
+      "valid_labels_with_end_x_below_120": 15,
+      "out": 3
+    },
+    "historical": {
+      "attempts": 158,
+      "eligible": 153,
+      "end_x_below_120": 37,
+      "valid_labels_with_end_x_below_120": 37,
+      "out": 5
+    }
+  },
+  "pilot_post_out_rows": [
+    {
+      "id": "6aedc217-7451-4396-8020-13fd92494c3b",
+      "player": "Marcos Aoás Corrêa",
+      "shot_outcome": "Post",
+      "y_goal": 35.9,
+      "direction": "Out"
+    }
+  ],
+  "evaluated_off_target_rows": [
+    {
+      "id": "7559464d-104b-4f53-b4f6-1f71e069fb0d",
+      "player": "Harry Kane",
+      "shot_outcome": "Off T",
+      "y_goal": 38.7,
+      "direction": "Left"
+    }
+  ],
+  "pose_delay_kick_sets": {
+    "3": {
+      "kicks": 33,
+      "same_kick_set_as_delay_3": true
+    },
+    "5": {
+      "kicks": 31,
+      "same_kick_set_as_delay_3": false
+    },
+    "7": {
+      "kicks": 32,
+      "same_kick_set_as_delay_3": false
+    }
+  }
+}

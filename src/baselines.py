@@ -1,8 +1,8 @@
-"""Implement the two prediction methods you choose for comparison."""
+"""Historical frequency rules: baseline_one is population; baseline_two is individual."""
 
 
 def predict_baseline_one(history):
-    """Predict from an oldest-to-newest list of eligible past directions.
+    """Population baseline (baseline_one) from eligible oldest-to-newest directions.
 
     Example: ["Right", "Left", "Right"]. The current penalty must not
     be included. Ties use the most recently observed tied direction.
@@ -32,6 +32,7 @@ def predict_baseline_one(history):
 
 
 def predict_baseline_two(history, player_id, population_prediction):
+    """Individual baseline (baseline_two), with population fallback if history is empty."""
     player_history = history.get(player_id, [0])
     prediction = predict_baseline_one(player_history[1:])
     return prediction if prediction is not None else population_prediction

@@ -7,11 +7,11 @@ Final report - version 1 - 28 November 2026
 
 ### Objective
 
-Assess whether a player's previously observed penalty directions predict their next penalty better than the population history available at the same time. As a secondary exploratory question, examine whether images before ball contact provide measurable body cues.
+Assess whether a player's previously observed penalty directions predict their next penalty better than the available pooled history defined below. As a secondary exploratory question, examine whether images before ball contact provide measurable body cues.
 
 ### Summary
 
-The main experiment is a descriptive pilot study implemented in Python. It uses the 64 penalties from the men's 2022 World Cup available in StatsBomb Open Data. The population baseline predicts the most frequent direction in the available overall history. The individual baseline uses the taker's own history, falling back to the population baseline when necessary. Both methods are evaluated on the same attempts by players with at least one earlier eligible observation.
+The main experiment is a descriptive pilot study implemented in Python. It uses the 64 penalties from the men's 2022 World Cup available in StatsBomb Open Data. The population baseline predicts the most frequent direction in the available overall history. On the enriched evaluation sample it predicted Left on all 21 attempts, so its score equals the share of Left outcomes. The individual baseline uses the taker's own history, falling back to the population baseline when necessary. Both methods are evaluated on the same attempts by players with at least one earlier eligible observation.
 
 | History and evaluation sample | Population baseline | Individual baseline |
 | --- | --- | --- |
@@ -19,7 +19,15 @@ The main experiment is a descriptive pilot study implemented in Python. It uses 
 | Enriched history, same 13 attempts | 8/13 (61.5%) | 8/13 (61.5%) |
 | Enriched history, 21 eligible attempts | 14/21 (66.7%) | 12/21 (57.1%) |
 
-Additional history increases coverage but does not establish an advantage for the individual baseline. Comparing the 21-attempt result with the 13-attempt result does not isolate a model improvement: the evaluation population also changes. The comparison on the same 13 attempts separates this change in sample composition.
+Additional history increases coverage without resolving the comparative value of the two rules. Comparing the 21-attempt result with the 13-attempt result does not isolate a model improvement: the evaluation population also changes. The comparison on the same 13 attempts separates this change in sample composition.
+
+In the saved columns and code, baseline_one is the population baseline and baseline_two is the individual baseline. The enriched pool consists of penalties from the selected StatsBomb open-data matches in the 2018-01-01 to 2022-11-19 window, plus earlier World Cup 2022 attempts available under the availability rule.
+
+Of the evaluated outcomes, 14 are Left, 5 Right and 2 Center. The population rule never predicted Center. The population rule alone is correct on 6 attempts and the individual rule alone on 4; both are correct on 8 and neither on 3. There are 11 direction-prediction disagreements but 10 discordant correctness pairs; one disagreement leaves both rules wrong. The nominal exact two-sided McNemar p-value is 0.75390625. Nominal 95% Wilson intervals are 45.4% to 82.8% for the population score and 36.5% to 75.5% for the individual score. These statistics are nominal and exploratory: attempts are clustered by player and share history, so independence assumptions do not hold. They are not cluster-adjusted evidence of equivalence or general superiority.
+
+### Sample composition
+
+The 21 attempts come from 12 players. Messi contributes 7, Mbappe 3, Kane 2, and each of the other 9 players contributes one. Exactly 6 attempts have one prior eligible penalty; scores on these are 4/6 population and 2/6 individual. Shootouts (period 5) account for 9/21 attempts, scoring 7/9 versus 4/9; other periods score 7/12 versus 8/12. Subgroup splits are post hoc and exploratory.
 
 ### Status of the two study components
 
@@ -29,7 +37,7 @@ Additional history increases coverage but does not establish an advantage for th
 
 ### Main conclusion
 
-Personalisation by simple direction counts does not improve performance in this sample. This does not establish the general superiority of population history or the absence of information in individual habits. The video work primarily shows that landmark quality and observation timing must be checked before comparing models.
+The individual baseline scored lower on this sample, but the small, player-clustered sample does not support a general conclusion about either rule. This does not establish the general superiority of the population baseline or the absence of information in individual habits. The video work primarily shows that landmark quality and observation timing must be checked before comparing models.
 
 ## Historical method and verification
 
@@ -43,15 +51,21 @@ If x1 is less than or equal to x0, or coordinates are missing or non-finite, no 
 
 Directions use the taker's viewpoint: Left corresponds to smaller y values and Right to larger values. The centre zone spans 38.95 to 41.05. Values outside 36 to 44 are labelled Out. Height is ignored: Out means horizontally wide, not above the crossbar. These boundaries are expressed in the source's standardised coordinate grid.
 
+Horizontal classification excludes 3/64 pilot attempts as Out, including a Post outcome at y=35.9. It excludes 5/158 historical attempts as Out. Labels rely on goal-line extrapolation from endpoints short of x=120 for 15/64 pilot and 37/158 historical attempts. Among the evaluated attempts, 1 Off T shot is nevertheless scored by horizontal direction alone; the label is not an on-target judgement.
+
 ### Available history and evaluation
 
 Attempts labelled Out, with missing directions or with missing player IDs are excluded from history. For each attempt, available history includes earlier days and earlier attempts in the same match; other matches on the same day are excluded. Predictions are generated before adding the current attempt. Frequency ties are resolved using the most recently observed tied direction in the retained order.
 
 Accuracy is the number of correct predictions divided by the number of evaluated attempts. Both methods use the same denominator and require non-missing predictions. There is no random training/test split for this component: history grows sequentially.
 
+For each evaluated attempt, available history contains 153 eligible pre-tournament penalties, plus 3 to 60 earlier eligible World Cup attempts under the availability rule. The same historical attempts recur across predictions; these per-attempt history sizes are not independent samples. The summary script prints the composition for every evaluated row.
+
 ### Extending historical coverage
 
 A fixed window from 1 January 2018 to 19 November 2022 was defined before calculating the enriched-history results. Of 392 available men's matches, 242 listed at least one of the tournament's 51 takers in their lineups. Their events supplied 158 penalties, including 153 eligible attempts. Eight takers therefore have observed pre-tournament history. Every penalty from the selected matches contributes to the population history, including penalties by players outside these eight takers.
+
+La Liga accounts for 121/242 selected historical matches (50.0%), 35/158 historical penalties (22.15%), and 35/153 eligible historical penalties (22.88%). Only 69/242 selected historical matches contain a penalty. Match shares therefore do not describe penalty shares.
 
 The source files are retained and tied to the following StatsBomb revision:
 
@@ -67,7 +81,7 @@ No retrieval failures were recorded. Coverage is selective: a missing observatio
 | Original: 38.95 to 41.05 | 14/21 | 12/21 |
 | Wide: 38.60 to 41.40 | 11/21 | 11/21 |
 
-The observed advantage is not invariant to the class definitions. The 21 attempts come from 12 players: Messi contributes seven, Mbappe three, Kane two, and nine other players one each. These observations are not independent repetitions. Exploratorily excluding Messi and Mbappe from scoring alone gives 8/11 versus 5/11; the history is unchanged. None of these small subgroups supports a general or causal conclusion.
+The observed score difference is not invariant to the class definitions. The 21 attempts come from 12 players: Messi contributes seven, Mbappe three, Kane two, and nine other players one each. These observations are not independent repetitions. Exploratorily excluding Messi and Mbappe from scoring alone gives 8/11 versus 5/11; the history is unchanged. None of these small subgroups supports a general or causal conclusion. The narrow, original and wide zones label 2, 2 and 5 evaluated attempts Center, respectively; these counts are checked by experiments.check_sensitivity.
 
 ## Video exploration and quality audit
 
@@ -75,7 +89,7 @@ The observed advantage is not invariant to the class definitions. The 21 attempt
 
 A second dataset, separate from StatsBomb, contains 4,396 pose rows from 88 penalties and 101 camera sequences. Shoulder, hip, knee and ankle coordinates are published estimates from Li and Pifer, rather than output from a detector trained in this project. Multiple views can correspond to the same kick.
 
-The trials used one rear/central C view per kick and a pose observed at least three frames before the source contact marker. Delays of five and seven frames were also examined. The marker's alignment with actual contact, slow-motion playback speed and the exact viewpoint of the L/R labels were not fully verified.
+The trials used one rear/central C view per kick and a pose observed at least three frames before the source contact marker. Delays of five and seven frames were also examined. The delay-5 and delay-7 trials contain 31 and 32 kicks, respectively, versus 33 for delay 3. These are different kick sets, not matched comparisons of timing effects. The marker's alignment with actual contact, slow-motion playback speed and the exact viewpoint of the L/R labels were not fully verified.
 
 Three feature groups were compared separately and together: apparent torso lean; the projected hip line; and non-kicking-leg geometry, with the support side selected using the source's footedness label. Distances are normalised by projected torso length. These features are not a three-dimensional hip rotation, a physical anatomical length or the heel-to-toe axis of the foot.
 
@@ -122,9 +136,13 @@ python run_pilot.py \
   --output-dir output/reproduction/pilot
 python -m tools.verify_project --skip-media-audit \
   --output-dir output/reproduction/verification
+python -m experiments.check_sensitivity
+python -m tools.summarize_historical
 ```
 
-The public-checkout command reproduces the CSV results and explicitly skips the unpublished-media audit. In the complete local workspace, omitting --skip-media-audit also checks all 1,478 protected files. Research scripts are in experiments/, image tools in tools/, and protocols and intermediate notes in docs/. The final table is reports/final_results.csv. Its status column distinguishes reproduced historical calculations from provisional pose scores. Original source data and annotations have been preserved.
+The commands have distinct scopes. run_pilot.py --from-csv reproduces the tournament-only evaluation rows. tools.verify_project recomputes historical predictions for the tournament-only and enriched samples, checks their scores and regenerates final_results.csv in the chosen output directory. It copies saved pose-model summary CSVs rather than recomputing those scores. experiments.check_sensitivity runs the centre-zone checks without network access; its generated files go to data/processed/expanded_history/sensitivity/ and are not committed. The public-checkout command explicitly skips the unpublished-media audit.
+
+Pose-model scores cannot be regenerated from this checkout alone: the experiments require data/raw/pose_feasibility/kicker_pose_keypoints.csv, which is not included. The [Li and Pifer version-1 landing page](https://data.mendeley.com/datasets/brx9bsxnpx/1) confirms this dataset and provides Download All. Download the release, extract kicker_pose_keypoints.csv and place it at that path. This file is required for the pose-model scripts; video auditing additionally requires the separately supplied clips. Obtaining the source does not resolve the pose-quality issues described here. In the complete local workspace, omitting --skip-media-audit also checks all 1,478 protected files. Research scripts are in experiments/, image tools in tools/, and protocols and intermediate notes in docs/. The final table is reports/final_results.csv. Its status column distinguishes reproduced historical calculations from provisional pose scores. Original source data and annotations have been preserved.
 
 ### Proposed future work, not completed
 
@@ -136,7 +154,7 @@ El Kailani and colleagues report supporting-foot alignment with ball trajectory 
 
 ### Contributions, sources and scope
 
-The project author formulated the questions, developed hypotheses from images, wrote and discussed Python functions, and performed manual annotations. AI assistance was used in the project, including code optimisation, test execution and identifying invalid data. Automatic pose landmarks come from the published source. This is a personal pilot study, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
+The project author formulated the questions, developed hypotheses from images, wrote and discussed Python functions, and performed manual annotations. AI assistance included code refactoring in run_pilot.py; drafting the verification and descriptive-summary tools (tools/verify_project.py and tools/summarize_historical.py); executing tests and CSV checks; and editing README and report text. **TODO (author confirmation before application): identify which original predictor and geometry functions were independently written, adapted or AI-assisted; those authorship details have not been independently verified.** Automatic pose landmarks come from the published source. This is a personal pilot study, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
 
 [1] StatsBomb Open Data. https://github.com/statsbomb/open-data. The historical revision is specified in Section 2.3. Source usage and attribution conditions apply.
 

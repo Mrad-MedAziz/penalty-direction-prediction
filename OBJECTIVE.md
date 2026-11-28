@@ -4,7 +4,7 @@
 
 ## Main question
 
-Does a player's observed penalty-direction history predict their next attempt better than the population history available at the same time?
+Does a player's observed penalty-direction history predict their next attempt better than the available pooled history under the documented availability rule?
 
 ## Completed objectives
 
