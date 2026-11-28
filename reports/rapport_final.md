@@ -131,7 +131,7 @@ L'étude d'El Kailani et collaborateurs sur 142 penalties rapporte 89,44 % d'ali
 
 ### Contributions, sources et limites de présentation
 
-Le porteur du projet a formulé les questions, développé des hypothèses à partir des images, écrit et discuté des fonctions Python, et réalisé des annotations manuelles. Une assistance IA a contribué à l'implémentation, aux calculs, à l'organisation, aux contrôles et à la rédaction. Les repères de pose automatiques sont ceux de la source publiée. Ce travail est une étude pilote personnelle, sans revendication de résultat biomécanique établi, de nouveau réseau neuronal ou de performance opérationnelle de gardien.
+Le porteur du projet a formulé les questions, développé des hypothèses à partir des images, écrit et discuté des fonctions Python, et réalisé des annotations manuelles. Une assistance IA a été utilisée dans le projet, notamment pour l'optimisation du code, l'exécution des tests et le repérage des données invalides. Les repères de pose automatiques sont ceux de la source publiée. Ce travail est une étude pilote personnelle, sans revendication de résultat biomécanique établi, de nouveau réseau neuronal ou de performance opérationnelle de gardien.
 
 [1] StatsBomb Open Data. https://github.com/statsbomb/open-data. Le commit de l'extension est indiqué page 2. Respecter les conditions d'usage et d'attribution de la source.
 

@@ -69,6 +69,6 @@ Extension épinglée au commit `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`.
 
 Li et Pifer, *EPL Penalty Kick Data Recorded by a Computer Vision Model*, v1 : https://doi.org/10.17632/brx9bsxnpx.1. Respecter les licences et les droits distincts des vidéos tierces.
 
-Questions, hypothèses, annotations et développement discuté par Mohamed Aziz Mrad ; assistance IA pour l'implémentation, les analyses, les contrôles et la rédaction. Les poses automatiques proviennent du jeu publié, sans entraînement d'un détecteur dans ce projet.
+Questions, hypothèses, annotations et développement discuté par Mohamed Aziz Mrad. Une assistance IA a été utilisée dans le projet, notamment pour l'optimisation du code, l'exécution des tests et le repérage des données invalides. Les poses automatiques proviennent du jeu publié, sans entraînement d'un détecteur dans ce projet.
 
 Le rapport décrit les commandes de contrôle utilisées dans l’espace de travail complet ; pour un clone GitHub sans médias, utiliser la commande `--skip-media-audit` ci-dessus.
