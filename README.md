@@ -67,3 +67,7 @@ Source terms: https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf. De
 Li and Pifer, *EPL Penalty Kick Data Recorded by a Computer Vision Model*, v1: https://doi.org/10.17632/brx9bsxnpx.1. Source licences and separate rights in third-party videos apply.
 
 Questions, hypotheses, annotations and discussed implementation by Mohamed Aziz Mrad. AI assistance was used in the project, including code optimisation, test execution and identifying invalid data. Automatic poses come from the published dataset; no pose detector was trained in this project.
+
+## Local image folders
+
+No photo or video folders are included in the public repository. In the full local workspace, `photos_orientation` supplies the manual ankle examples; `photos_orientation_complete` contains the frame-by-frame review sequences; `photos_orientation_late` retains an earlier late-approach export; and `photos_blind` retains the blind-review examples. These review records are kept locally for traceability rather than duplicated in the public release.

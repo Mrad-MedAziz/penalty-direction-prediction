@@ -68,7 +68,7 @@ def main():
     pd.DataFrame(all_records).to_csv(OUT/'index_photos.csv',index=False)
     # Split overview for legible navigation.
     for page,start in enumerate(range(0,len(overview),8),1):
-        cv2.imwrite(str(OUT/f'apercu_{page}.jpg'),np.concatenate(overview[start:start+8],axis=0))
+        cv2.imwrite(str(OUT/f'overview_{page}.jpg'),np.concatenate(overview[start:start+8],axis=0))
     (OUT/'READ_ME.txt').write_text('''COMPLETE LATE-APPROACH SEQUENCES
 
 Every frame in each selected approach window is included through the LAST FRAME

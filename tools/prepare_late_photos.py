@@ -51,7 +51,7 @@ def main():
         cap.release()
         previews.append(np.concatenate(tiles,axis=1))
     pd.DataFrame(records).to_csv(OUT/'index_photos.csv',index=False)
-    cv2.imwrite(str(OUT/'apercu.jpg'),np.concatenate(previews,axis=0))
+    cv2.imwrite(str(OUT/'overview.jpg'),np.concatenate(previews,axis=0))
     (OUT/'READ_ME.txt').write_text('''LATER APPROACH PHOTOS — SEQUENCES 4 TO 8
 
 Six consecutive late-approach frames per sequence, full resolution and without
