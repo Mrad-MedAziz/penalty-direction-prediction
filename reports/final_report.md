@@ -11,7 +11,7 @@ Assess whether a player's previously observed penalty directions predict their n
 
 ### Summary
 
-The main experiment is a descriptive pilot study implemented in Python. It uses the 64 penalties from the men's 2022 World Cup available in StatsBomb Open Data. The population baseline predicts the most frequent direction in the available overall history. On the enriched evaluation sample it predicted Left on all 21 attempts, so its score equals the share of Left outcomes. The individual baseline uses the taker's own history, falling back to the population baseline when necessary. Both methods are evaluated on the same attempts by players with at least one earlier eligible observation.
+The main experiment is a descriptive pilot study implemented in Python. It uses the 64 penalties from the men's 2022 World Cup available in StatsBomb Open Data. The population baseline predicts the most frequent direction in the available overall history. On the enriched evaluation sample it predicted Left on all 21 attempts, so its score equals the share of Left outcomes. The individual baseline uses the taker's own history, falling back to the population baseline when necessary. Both methods are evaluated on the same attempts by players with at least one earlier eligible observation. Excluding Out attempts conditions the sample on the observed outcome (the extrapolated horizontal goal-line position), so these accuracies do not apply to all penalties taken.
 
 | History and evaluation sample | Population baseline | Individual baseline |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ Of the evaluated outcomes, 14 are Left, 5 Right and 2 Center. The population rul
 
 ### Sample composition
 
-The 21 attempts come from 12 players. Messi contributes 7, Mbappe 3, Kane 2, and each of the other 9 players contributes one. Exactly 6 attempts have one prior eligible penalty; scores on these are 4/6 population and 2/6 individual. Shootouts (period 5) account for 9/21 attempts, scoring 7/9 versus 4/9; other periods score 7/12 versus 8/12. Subgroup splits are post hoc and exploratory.
+The 21 attempts come from 12 players. Messi contributes 7, Mbappé 3, Kane 2, and each of the other 9 players contributes one. Exactly 6 attempts have one prior eligible penalty; scores on these are 4/6 population and 2/6 individual. Shootouts (period 5) account for 9/21 attempts, scoring 7/9 versus 4/9; other periods score 7/12 versus 8/12. Subgroup splits are post hoc and exploratory.
 
 ### Status of the two study components
 
@@ -37,7 +37,7 @@ The 21 attempts come from 12 players. Messi contributes 7, Mbappe 3, Kane 2, and
 
 ### Main conclusion
 
-The individual baseline scored lower on this sample, but the small, player-clustered sample does not support a general conclusion about either rule. This does not establish the general superiority of the population baseline or the absence of information in individual habits. The video work primarily shows that landmark quality and observation timing must be checked before comparing models.
+The individual baseline scores lower under the original centre-zone definition, but under the wide zone (38.60 to 41.40) the two rules tie at 11/21 versus 11/21. The sign of the individual-minus-population score difference therefore depends on the class definition: negative under the original zone and zero under the wide zone. The small, player-clustered, outcome-conditioned sample does not support a general conclusion about either rule. This does not establish the general superiority of the population baseline or the absence of information in individual habits. The video work primarily shows that landmark quality and observation timing must be checked before comparing models.
 
 ## Historical method and verification
 
@@ -47,6 +47,10 @@ Matches are ordered by date and kickoff time, then penalties by their event inde
 
 From the starting point (x0, y0) and observed endpoint (x1, y1), the horizontal goal-line coordinate is estimated using the following linear extrapolation.
 
+$$
+\hat{y}_{\mathrm{goal}}=y_0+(120-x_0)\frac{y_1-y_0}{x_1-x_0}.
+$$
+
 If x1 is less than or equal to x0, or coordinates are missing or non-finite, no estimate is used. Linear extrapolation does not reconstruct the actual ball trajectory.
 
 Directions use the taker's viewpoint: Left corresponds to smaller y values and Right to larger values. The centre zone spans 38.95 to 41.05. Values outside 36 to 44 are labelled Out. Height is ignored: Out means horizontally wide, not above the crossbar. These boundaries are expressed in the source's standardised coordinate grid.
@@ -55,7 +59,7 @@ Horizontal classification excludes 3/64 pilot attempts as Out, including a Post 
 
 ### Available history and evaluation
 
-Attempts labelled Out, with missing directions or with missing player IDs are excluded from history. For each attempt, available history includes earlier days and earlier attempts in the same match; other matches on the same day are excluded. Predictions are generated before adding the current attempt. Frequency ties are resolved using the most recently observed tied direction in the retained order.
+Attempts labelled Out (horizontally wide shots and the post attempt classified outside the horizontal frame) are excluded from both history and evaluation, as are attempts with missing directions or missing player IDs. Reported accuracy therefore applies only to eligible returning-taker attempts whose extrapolated goal-line position falls within the horizontal frame (36 to 44), not to all penalties taken. For each attempt, available history includes earlier days and earlier attempts in the same match; other matches on the same day are excluded. Predictions are generated before adding the current attempt. Frequency ties are resolved using the most recently observed tied direction in the retained order.
 
 Accuracy is the number of correct predictions divided by the number of evaluated attempts. Both methods use the same denominator and require non-missing predictions. There is no random training/test split for this component: history grows sequentially.
 
@@ -81,7 +85,7 @@ No retrieval failures were recorded. Coverage is selective: a missing observatio
 | Original: 38.95 to 41.05 | 14/21 | 12/21 |
 | Wide: 38.60 to 41.40 | 11/21 | 11/21 |
 
-The observed score difference is not invariant to the class definitions. The 21 attempts come from 12 players: Messi contributes seven, Mbappe three, Kane two, and nine other players one each. These observations are not independent repetitions. Exploratorily excluding Messi and Mbappe from scoring alone gives 8/11 versus 5/11; the history is unchanged. None of these small subgroups supports a general or causal conclusion. The narrow, original and wide zones label 2, 2 and 5 evaluated attempts Center, respectively; these counts are checked by experiments.check_sensitivity.
+Under the wide zone (38.60 to 41.40), the two rules tie at 11/21 versus 11/21. The negative individual-minus-population difference under the original zone becomes zero under the wide zone, so its sign depends on the class definition. The 21 attempts come from 12 players: Messi contributes seven, Mbappé three, Kane two, and nine other players one each. These observations are not independent repetitions. Exploratorily excluding Messi and Mbappé from scoring alone gives 8/11 versus 5/11; the history is unchanged. None of these small subgroups supports a general or causal conclusion. The narrow, original and wide zones label 2, 2 and 5 evaluated attempts Center, respectively; these counts are checked by experiments.check_sensitivity.
 
 ## Video exploration and quality audit
 
@@ -140,9 +144,9 @@ python -m experiments.check_sensitivity
 python -m tools.summarize_historical
 ```
 
-The commands have distinct scopes. run_pilot.py --from-csv reproduces the tournament-only evaluation rows. tools.verify_project recomputes historical predictions for the tournament-only and enriched samples, checks their scores and regenerates final_results.csv in the chosen output directory. It copies saved pose-model summary CSVs rather than recomputing those scores. experiments.check_sensitivity runs the centre-zone checks without network access; its generated files go to data/processed/expanded_history/sensitivity/ and are not committed. The public-checkout command explicitly skips the unpublished-media audit.
+The commands have distinct scopes. run_pilot.py `--from-csv` reproduces the tournament-only evaluation rows. tools.verify_project recomputes historical predictions for the tournament-only and enriched samples, checks their scores and regenerates final_results.csv in the chosen output directory. It copies saved pose-model summary CSVs rather than recomputing those scores. experiments.check_sensitivity runs the centre-zone checks without network access; its generated files go to data/processed/expanded_history/sensitivity/ and are not committed. The public-checkout command explicitly skips the unpublished-media audit.
 
-Pose-model scores cannot be regenerated from this checkout alone: the experiments require data/raw/pose_feasibility/kicker_pose_keypoints.csv, which is not included. The [Li and Pifer version-1 landing page](https://data.mendeley.com/datasets/brx9bsxnpx/1) confirms this dataset and provides Download All. Download the release, extract kicker_pose_keypoints.csv and place it at that path. This file is required for the pose-model scripts; video auditing additionally requires the separately supplied clips. Obtaining the source does not resolve the pose-quality issues described here. In the complete local workspace, omitting --skip-media-audit also checks all 1,478 protected files. Research scripts are in experiments/, image tools in tools/, and protocols and intermediate notes in docs/. The final table is reports/final_results.csv. Its status column distinguishes reproduced historical calculations from provisional pose scores. Original source data and annotations have been preserved.
+Pose-model scores cannot be regenerated from this checkout alone: the experiments require data/raw/pose_feasibility/kicker_pose_keypoints.csv, which is not included. The [Li and Pifer version-1 landing page](https://data.mendeley.com/datasets/brx9bsxnpx/1) confirms this dataset and provides Download All. Download the release, extract kicker_pose_keypoints.csv and place it at that path. This file is required for the pose-model scripts; video auditing additionally requires the separately supplied clips. Obtaining the source does not resolve the pose-quality issues described here. In the complete local workspace, omitting `--skip-media-audit` also checks all 1,478 protected files. Research scripts are in experiments/, image tools in tools/, and protocols and intermediate notes in docs/. The final table is reports/final_results.csv. Its status column distinguishes reproduced historical calculations from provisional pose scores. Original source data and annotations have been preserved.
 
 ### Proposed future work, not completed
 
@@ -150,7 +154,7 @@ Further work should independently verify label conventions, tracked-person ident
 
 ### Relation to published research
 
-El Kailani and colleagues report supporting-foot alignment with ball trajectory in 89.44% of 142 penalties, compared with 49.29% for the torso and 33.80% for the head. Their descriptions at the moment of the kick and compatibility rates are not held-out classification accuracies. The study motivates the question but does not validate this project's measurements or results [3].
+El Kailani and colleagues report supporting-foot alignment with ball trajectory in 89.44% of 142 penalties, compared with 49.29% for the torso and 33.80% for the head. Their descriptions at the moment of the kick and compatibility rates are not held-out classification accuracies. The study motivates the question but does not validate this project's measurements or results [3]. The percentages and sample size were rechecked against the journal abstract and the paper's Tables 1-3.
 
 ### Contributions, sources and scope
 
@@ -160,4 +164,4 @@ The project author formulated the questions, developed hypotheses from images, w
 
 [2] Li, F. and Pifer, N. D. EPL Penalty Kick Data Recorded by a Computer Vision Model, version 1. https://doi.org/10.17632/brx9bsxnpx.1. The dataset states a CC BY 4.0 licence; separate rights may apply to third-party videos.
 
-[3] El Kailani and colleagues, 2025. https://doi.org/10.7752/jpes.2025.11267. Primary source consulted for the percentages and definitions.
+[3] Ghazi El Kailani, Khaled Atiyat, Omar A'mir, Mersal Al-Mersal, Musallam Alrosan, Reem Alshammary, Assefa Tarawneh, Adel El Kailani, and Osama Abdel Fattah. A predictive model of penalty-kick direction based on body posture and kinematic indicators. Journal of Physical Education and Sport, 2025, 25(11), 2412-2417. https://doi.org/10.7752/jpes.2025.11267.

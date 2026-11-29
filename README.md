@@ -16,19 +16,19 @@ Start with the [research objective](OBJECTIVE.md) and the [final report](output/
 | Enriched history, same 13 attempts | 8/13 | 8/13 |
 | Enriched history, 21 attempts | 14/21 | 12/21 |
 
-The population baseline predicted Left on all 21 evaluated attempts, so its score equals the share of Left outcomes.
+The population baseline predicted Left on all 21 evaluated attempts, so its score equals the share of Left outcomes. Excluding Out attempts conditions the sample on the observed outcome (the extrapolated horizontal goal-line position), so these accuracies do not apply to all penalties taken.
 
 In the saved columns and code, baseline_one is the population baseline and baseline_two is the individual baseline. The enriched pool consists of penalties from the selected StatsBomb open-data matches in the 2018-01-01 to 2022-11-19 window, plus earlier World Cup 2022 attempts available under the availability rule.
 
 Of the evaluated outcomes, 14 are Left, 5 Right and 2 Center. The population rule never predicted Center. The population rule alone is correct on 6 attempts and the individual rule alone on 4; both are correct on 8 and neither on 3. There are 11 direction-prediction disagreements but 10 discordant correctness pairs; one disagreement leaves both rules wrong. The nominal exact two-sided McNemar p-value is 0.75390625. Nominal 95% Wilson intervals are 45.4% to 82.8% for the population score and 36.5% to 75.5% for the individual score. These statistics are nominal and exploratory: attempts are clustered by player and share history, so independence assumptions do not hold. They are not cluster-adjusted evidence of equivalence or general superiority.
 
-The 21 attempts come from 12 players. Messi contributes 7, Mbappe 3, Kane 2, and each of the other 9 players contributes one. Exactly 6 attempts have one prior eligible penalty; scores on these are 4/6 population and 2/6 individual. Shootouts (period 5) account for 9/21 attempts, scoring 7/9 versus 4/9; other periods score 7/12 versus 8/12. Subgroup splits are post hoc and exploratory.
+The 21 attempts come from 12 players. Messi contributes 7, Mbappé 3, Kane 2, and each of the other 9 players contributes one. Exactly 6 attempts have one prior eligible penalty; scores on these are 4/6 population and 2/6 individual. Shootouts (period 5) account for 9/21 attempts, scoring 7/9 versus 4/9; other periods score 7/12 versus 8/12. Subgroup splits are post hoc and exploratory.
 
 La Liga accounts for 121/242 selected historical matches (50.0%), 35/158 historical penalties (22.15%), and 35/153 eligible historical penalties (22.88%). Only 69/242 selected historical matches contain a penalty. Match shares therefore do not describe penalty shares.
 
 Horizontal classification excludes 3/64 pilot attempts as Out, including a Post outcome at y=35.9. It excludes 5/158 historical attempts as Out. Labels rely on goal-line extrapolation from endpoints short of x=120 for 15/64 pilot and 37/158 historical attempts. Among the evaluated attempts, 1 Off T shot is nevertheless scored by horizontal direction alone; the label is not an on-target judgement.
 
-The individual baseline scored lower on this sample, but the small, player-clustered sample does not support a general conclusion about either rule.
+The individual baseline scores lower under the original centre-zone definition, but under the wide zone (38.60 to 41.40) the two rules tie at 11/21 versus 11/21. The sign of the individual-minus-population score difference therefore depends on the class definition: negative under the original zone and zero under the wide zone. The small, player-clustered, outcome-conditioned sample does not support a general conclusion about either rule.
 
 Historical coverage is selective, and the results are descriptive. Body-cue model scores are **provisional following a failed pose-quality audit** and do not validate biomechanical prediction. Actual foot orientation and foot-to-ball distance have not received a validated quantitative evaluation.
 
@@ -49,7 +49,7 @@ python -m tools.summarize_historical
 
 Reproduction from saved CSV files needs no network after dependency installation.
 
-The commands have distinct scopes. run_pilot.py --from-csv reproduces the tournament-only evaluation rows. tools.verify_project recomputes historical predictions for the tournament-only and enriched samples, checks their scores and regenerates final_results.csv in the chosen output directory. It copies saved pose-model summary CSVs rather than recomputing those scores. experiments.check_sensitivity runs the centre-zone checks without network access; its generated files go to data/processed/expanded_history/sensitivity/ and are not committed. The public-checkout command explicitly skips the unpublished-media audit.
+The commands have distinct scopes. run_pilot.py `--from-csv` reproduces the tournament-only evaluation rows. tools.verify_project recomputes historical predictions for the tournament-only and enriched samples, checks their scores and regenerates final_results.csv in the chosen output directory. It copies saved pose-model summary CSVs rather than recomputing those scores. experiments.check_sensitivity runs the centre-zone checks without network access; its generated files go to data/processed/expanded_history/sensitivity/ and are not committed. The public-checkout command explicitly skips the unpublished-media audit.
 
 Pose-model scores cannot be regenerated from this checkout alone: the experiments require data/raw/pose_feasibility/kicker_pose_keypoints.csv, which is not included. The [Li and Pifer version-1 landing page](https://data.mendeley.com/datasets/brx9bsxnpx/1) confirms this dataset and provides Download All. Download the release, extract kicker_pose_keypoints.csv and place it at that path. This file is required for the pose-model scripts; video auditing additionally requires the separately supplied clips. Obtaining the source does not resolve the pose-quality issues described here.
 

@@ -1,6 +1,6 @@
 $ python -m pytest -q
 ..............................................                           [100%]
-46 passed in 2.11s
+46 passed in 6.13s
 
 $ python run_pilot.py --from-csv data/processed/penalties.csv --output-dir output/reproduction/pilot
 Penalty rows: 64
