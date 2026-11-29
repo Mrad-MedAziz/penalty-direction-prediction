@@ -1,0 +1,30 @@
+{
+  "revision": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "start": "2000-01-01",
+  "end": "2026-11-28",
+  "gender": "male",
+  "matches": 2616,
+  "penalties": 1026,
+  "players_all_nonmissing": 529,
+  "competitions": 11,
+  "seasons_with_matches": 47,
+  "excluded_reasons": {
+    "eligible": 998,
+    "Out": 19,
+    "missing_required_fields": 9
+  },
+  "labelled_out_including_other_missing_fields": 19,
+  "missing_date_match_entries": 0,
+  "outside_window_match_entries": 35,
+  "retrieval_errors": [],
+  "inputs_csv_sha256": "a168bc8a1db35713e077abb81897674896370ecbff475c40be6f45ed8cd48f7d",
+  "licence": {
+    "name": "StatsBomb Public Data User Agreement",
+    "url": "https://github.com/statsbomb/open-data/blob/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/LICENSE.pdf",
+    "research_and_public_analysis": "permitted under source terms",
+    "event_level_redistribution": "restricted by sections 1.2.1 and 7; inputs and predictions kept local",
+    "existing_v1_redistribution_permission": "TODO: author confirmation; original files unchanged",
+    "sha256": "a5462e69aeb71a39268b760b110c5c2190a2e0cee3015ba976f66bd71f6c2bb4"
+  },
+  "other_providers": "Not included: no other-provider licence and coordinate harmonisation audit completed."
+}

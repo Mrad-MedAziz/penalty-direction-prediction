@@ -38,3 +38,12 @@ data/processed/decision_tree/*
 
 # Personal learning notes stay outside the public repository
 PYTHON_REFERENCE.md
+
+# V2 source data stay local under the verified StatsBomb user agreement
+reports/v2/.cache/
+reports/v2/inputs/
+reports/v2/predictions/
+
+# Generated inclusion fragments; final text is in README and the main report
+reports/v2/readme_top.md
+reports/v2/report_section.md

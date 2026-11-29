@@ -1,5 +1,43 @@
 # Penalty Direction Prediction
 
+The expanded sample does not resolve an adaptive-versus-population log-loss difference.
+
+485 evaluable attempts from 169 returning takers; population log-loss 0.9673, adaptive 0.9688; adaptive minus population +0.0016, conditional player-cluster 95% interval [-0.0057, +0.0103].
+
+![Pre-specified log-loss versus k](reports/v2/log_loss_curve.png)
+
+Offline reproduction after the local source download:
+
+```bash
+python -m src.v2.run
+```
+
+**Limitations:** The primary sample excludes horizontal Out attempts and missing fields, so it is outcome-conditioned. Source coverage is selective, not a random population sample. Player-cluster intervals hold forecasts fixed and do not reproduce dependence through shared pooled history. Log-loss uses epsilon clipping; pure-individual and always-Left forecasts can assign raw zero probability. The full-sample curve minimum is descriptive, not a prospectively chosen winning k. Source event data are local-only under the verified user agreement; a fresh checkout needs the separate downloader before offline reproduction. Pose results remain unvalidated and were not retrained.
+
+See [the pre-registered protocol](docs/protocol_v2.md), [full v2 report](reports/v2/REPORT.md), and [v2 tables](reports/v2/curve.csv).
+
+## Source access and reproduction
+
+Install the v1 and v2 dependencies, then download the pinned official source once:
+
+```bash
+python -m pip install -r requirements.txt -r src/v2/requirements.txt
+python -m src.v2.data
+python -m src.v2.run
+```
+
+The final command is network-free and regenerates every v2 table and figure from the locally saved inputs. Source event CSVs, match-level inventories, per-attempt predictions and download caches are excluded from Git under the verified [StatsBomb Public Data User Agreement](https://github.com/statsbomb/open-data/blob/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/LICENSE.pdf), whose sections 1.2.1 and 7 restrict redistribution. Research and public analysis are permitted under its terms. No unrestricted data licence is asserted. A new checkout therefore needs the initial download; this is not a claim that the raw inputs are included.
+
+Data: StatsBomb Open Data. The logo below is the official source-provided attribution mark, not part of a future code licence.
+
+<img src="reports/v2/statsbomb_logo.png" alt="StatsBomb data attribution" width="180">
+
+TODO (author): confirm any permission needed for the already committed v1 event-level CSVs, and choose a code licence. Original-function authorship confirmation remains open. No second event-data provider has been incorporated without a licence and coordinate-convention audit.
+
+## Archived v1 pilot and unvalidated pose work
+
+The following v1 record is frozen: its historical scores and 19 original CSV files are unchanged. Pose-model results are unvalidated after the visual identity/occlusion audit; they are archived, were not extended and were not retrained for v2.
+
 A reproducible exploratory comparison of historical penalty-direction baselines, with a provisional body-cue feasibility audit.
 
 Personal exploratory study. Pilot version 1 completed on 28 November 2026. The repository remains open to updates if additional data or better-validated measurements become available.
@@ -8,7 +46,7 @@ Personal exploratory study. Pilot version 1 completed on 28 November 2026. The r
 
 Start with the [research objective](OBJECTIVE.md) and the [final report](output/pdf/final_report.pdf). The report has an editable [LaTeX source](reports/final_report.tex) and a [plain-text version](reports/final_report.md).
 
-## Results and limitations
+### Results and limitations
 
 | Shared evaluation sample | Population baseline | Individual baseline |
 | --- | --- | --- |
@@ -34,7 +72,7 @@ Historical coverage is selective, and the results are descriptive. Body-cue mode
 
 The [results CSV](reports/final_results.csv) contains a `status` column. The [experiment status table](reports/experiment_status.csv) distinguishes completed, provisional and unfinished work. The [CSV-derived summary](reports/historical_summary.json) records the descriptive calculations, and the [verification transcript](reports/review_verification.txt) preserves the command outputs.
 
-## Reproduce locally
+### Reproduce locally
 
 ```bash
 python3 -m venv .venv
@@ -57,7 +95,7 @@ In the complete local workspace only, `python -m tools.verify_project` additiona
 
 To download the pilot events again, run `python run_pilot.py`. This needs network access and writes to `data/processed`. To rerun the extension, use `python -m experiments.expand_history`; first read its protocol in `docs/protocols`. The historical source revision is pinned.
 
-## Repository structure
+### Repository structure
 
 - `run_pilot.py`: pilot entry point.
 - `src/`: extraction, geometry, historical predictors and evaluation.
@@ -70,7 +108,7 @@ To download the pilot events again, run `python run_pilot.py`. This needs networ
 
 The HTML annotation pages remain at the repository root to preserve relative links to local image folders.
 
-## Build the LaTeX report
+### Build the LaTeX report
 
 ```bash
 python -m pip install -r requirements-report.txt
@@ -80,7 +118,7 @@ python -m tools.build_report
 
 An existing Tectonic installation on PATH also works. The first compilation downloads LaTeX packages. The PDF and visual-review previews are written under `output/pdf/`. Edit `reports/final_report.tex` and rebuild to update the PDF; keep the plain-text report consistent.
 
-## Sources and contributions
+### Sources and contributions
 
 Historical event data are provided by **StatsBomb Open Data**: https://github.com/statsbomb/open-data.
 
@@ -92,7 +130,7 @@ Li and Pifer, *EPL Penalty Kick Data Recorded by a Computer Vision Model*, v1: h
 
 Questions, hypotheses, annotations and discussed implementation by Mohamed Aziz Mrad. AI assistance included code refactoring in run_pilot.py; drafting the verification and descriptive-summary tools (tools/verify_project.py and tools/summarize_historical.py); executing tests and CSV checks; and editing README and report text. **TODO (author confirmation before application): identify which original predictor and geometry functions were independently written, adapted or AI-assisted; those authorship details have not been independently verified.** Automatic poses come from the published dataset; no pose detector was trained in this project.
 
-## Local image folders
+### Local image folders
 
 No photo or video folders are included in the public repository. In the full local workspace, `photos_orientation` supplies the manual ankle examples; `photos_orientation_complete` contains the frame-by-frame review sequences; `photos_orientation_late` retains an earlier late-approach export; and `photos_blind` retains the blind-review examples. These review records are kept locally for traceability rather than duplicated in the public release.
 

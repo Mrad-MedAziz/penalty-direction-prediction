@@ -1,0 +1,48 @@
+competition_id,competition_name,season_id,season_name,matches,penalties
+2,Premier League,27,2015/2016,380,91
+2,Premier League,44,2003/2004,38,11
+7,Ligue 1,27,2015/2016,377,91
+7,Ligue 1,108,2021/2022,26,9
+7,Ligue 1,235,2022/2023,32,11
+9,1. Bundesliga,27,2015/2016,34,10
+9,1. Bundesliga,281,2023/2024,34,8
+11,La Liga,1,2017/2018,36,6
+11,La Liga,2,2016/2017,34,8
+11,La Liga,4,2018/2019,34,9
+11,La Liga,21,2009/2010,35,3
+11,La Liga,22,2010/2011,33,9
+11,La Liga,23,2011/2012,37,15
+11,La Liga,24,2012/2013,32,7
+11,La Liga,25,2013/2014,31,10
+11,La Liga,26,2014/2015,38,12
+11,La Liga,27,2015/2016,380,97
+11,La Liga,37,2004/2005,7,1
+11,La Liga,38,2005/2006,17,9
+11,La Liga,39,2006/2007,26,9
+11,La Liga,40,2007/2008,27,15
+11,La Liga,41,2008/2009,31,11
+11,La Liga,42,2019/2020,33,12
+11,La Liga,90,2020/2021,35,12
+12,Serie A,27,2015/2016,380,121
+16,Champions League,1,2017/2018,1,0
+16,Champions League,2,2016/2017,1,0
+16,Champions League,4,2018/2019,1,1
+16,Champions League,21,2009/2010,1,0
+16,Champions League,22,2010/2011,1,0
+16,Champions League,23,2011/2012,1,11
+16,Champions League,24,2012/2013,1,1
+16,Champions League,25,2013/2014,1,1
+16,Champions League,26,2014/2015,1,0
+16,Champions League,27,2015/2016,1,10
+16,Champions League,37,2004/2005,1,9
+16,Champions League,39,2006/2007,1,0
+16,Champions League,41,2008/2009,1,0
+16,Champions League,44,2003/2004,1,0
+43,FIFA World Cup,3,2018,64,68
+43,FIFA World Cup,106,2022,64,64
+44,Major League Soccer,107,2023,6,0
+55,UEFA Euro,43,2020,51,55
+55,UEFA Euro,282,2024,51,36
+223,Copa America,282,2024,32,49
+1238,Indian Super league,108,2021/2022,115,42
+1267,African Cup of Nations,107,2023,52,82

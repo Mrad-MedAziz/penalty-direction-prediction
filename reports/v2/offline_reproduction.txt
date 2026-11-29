@@ -1,0 +1,27 @@
+Primary evaluations: {'attempts': 485, 'players': 169}
+      model  attempts  log_loss    brier  accuracy  zero_raw_realised_probability
+        k=0       485  4.700262 0.864466  0.470103                            151
+      k=0.5       485  1.244556 0.731748  0.468041                              0
+        k=1       485  1.125900 0.679759  0.468041                              0
+        k=2       485  1.046095 0.637451  0.468041                              0
+        k=4       485  1.000050 0.611200  0.482474                              0
+        k=8       485  0.977361 0.598365  0.482474                              0
+       k=16       485  0.967884 0.593325  0.463918                              0
+       k=32       485  0.964735 0.591873  0.482474                              0
+       k=64       485  0.964290 0.591885  0.476289                              0
+ population       485  0.967253 0.594265  0.465979                              0
+always_left       485  7.178370 1.039175  0.480412                            252
+    uniform       485  1.098612 0.666667  0.480412                              0
+   adaptive       485  0.968803 0.594165  0.490722                              0
+Computing pre-specified permutation diagnostics...
+Permutation diagnostics: 100/999
+Permutation diagnostics: 200/999
+Permutation diagnostics: 300/999
+Permutation diagnostics: 400/999
+Permutation diagnostics: 500/999
+Permutation diagnostics: 600/999
+Permutation diagnostics: 700/999
+Permutation diagnostics: 800/999
+Permutation diagnostics: 900/999
+Computing hypothetical power design grid...
+Offline v2 tables, figures and report complete: /Users/zizou/Documents/github/penalty-direction-prediction/reports/v2

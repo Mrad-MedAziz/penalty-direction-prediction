@@ -1,0 +1,112 @@
+{
+  "source": {
+    "matches": 2616,
+    "matches_with_penalty": 655,
+    "extracted_penalties": 1026,
+    "observed_match_dates": [
+      "2003-08-16",
+      "2024-07-15"
+    ],
+    "observed_penalty_dates": [
+      "2003-08-16",
+      "2024-07-14"
+    ],
+    "eligible_attempts": 998,
+    "eligible_players": 513,
+    "competitions_with_penalties": 11,
+    "seasons_with_matches": 47,
+    "exclusions": {
+      "eligible": 998,
+      "Out": 19,
+      "missing_required_fields": 9
+    },
+    "revision": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb"
+  },
+  "evaluation": {
+    "attempts": 485,
+    "players": 169
+  },
+  "prior_thresholds": [
+    {
+      "minimum_prior": 1,
+      "players": 169,
+      "attempts": 485
+    },
+    {
+      "minimum_prior": 3,
+      "players": 44,
+      "attempts": 236
+    },
+    {
+      "minimum_prior": 5,
+      "players": 21,
+      "attempts": 160
+    }
+  ],
+  "adaptive_k_counts": {
+    "k=32": 175,
+    "k=64": 136,
+    "k=16": 120,
+    "k=8": 34,
+    "k=4": 20
+  },
+  "comparison": {
+    "log_loss": {
+      "adaptive_minus_population": 0.001550260834292305,
+      "conditional_player_cluster_95_interval": [
+        -0.005712302596256853,
+        0.010283024376173176
+      ]
+    },
+    "brier": {
+      "adaptive_minus_population": -9.962737362789719e-05,
+      "conditional_player_cluster_95_interval": [
+        -0.005682389713587285,
+        0.006481358586198891
+      ]
+    },
+    "accuracy": {
+      "adaptive_minus_population": 0.024742268041237112,
+      "conditional_player_cluster_95_interval": [
+        -0.0167918356532904,
+        0.05950555713878597
+      ]
+    },
+    "players": 169,
+    "attempts": 485
+  },
+  "under_150_warning": false,
+  "input_csv_sha256": "a168bc8a1db35713e077abb81897674896370ecbff475c40be6f45ed8cd48f7d",
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+  },
+  "limitations": [
+    "outcome-conditioned eligibility",
+    "selective men-only source coverage",
+    "shared population-history dependence not removed by conditional player bootstrap",
+    "numerical clipping",
+    "within-player ordering test is not a test of all stable individual habits"
+  ],
+  "optional_online_learning": "not planned or run",
+  "design": {
+    "k_grid": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0,
+      32.0,
+      64.0,
+      "infinity"
+    ],
+    "default_k": 4.0,
+    "burn_in_available_evaluations": 20,
+    "log_loss_epsilon": 1e-06,
+    "tie_rule": "prefer four, otherwise closest finite k, then smaller k",
+    "population_additive_smoothing": 0.5
+  }
+}
