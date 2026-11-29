@@ -28,11 +28,10 @@ python -m src.v2.run
 
 The final command is network-free and regenerates every v2 table and figure from the locally saved inputs. Source event CSVs, match-level inventories, per-attempt predictions and download caches are excluded from Git under the verified [StatsBomb Public Data User Agreement](https://github.com/statsbomb/open-data/blob/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/LICENSE.pdf), whose sections 1.2.1 and 7 restrict redistribution. Research and public analysis are permitted under its terms. No unrestricted data licence is asserted. A new checkout therefore needs the initial download; this is not a claim that the raw inputs are included.
 
-Data: StatsBomb Open Data. The logo below is the official source-provided attribution mark, not part of a future code licence.
+Data: StatsBomb Open Data. The logo below is the official source-provided attribution mark.
 
 <img src="reports/v2/statsbomb_logo.png" alt="StatsBomb data attribution" width="180">
 
-TODO (author): confirm any permission needed for the already committed v1 event-level CSVs, and choose a code licence. Original-function authorship confirmation remains open. No second event-data provider has been incorporated without a licence and coordinate-convention audit.
 
 ## Archived v1 pilot and unvalidated pose work
 
@@ -128,10 +127,8 @@ Source terms: https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf. De
 
 Li and Pifer, *EPL Penalty Kick Data Recorded by a Computer Vision Model*, v1: https://doi.org/10.17632/brx9bsxnpx.1. Source licences and separate rights in third-party videos apply.
 
-Questions, hypotheses, annotations and discussed implementation by Mohamed Aziz Mrad. AI assistance included code refactoring in run_pilot.py; drafting the verification and descriptive-summary tools (tools/verify_project.py and tools/summarize_historical.py); executing tests and CSV checks; and editing README and report text. **TODO (author confirmation before application): identify which original predictor and geometry functions were independently written, adapted or AI-assisted; those authorship details have not been independently verified.** Automatic poses come from the published dataset; no pose detector was trained in this project.
+The author formulated the research questions, wrote the original v1 code and performed the manual annotations. AI tools were used for code optimisation, automation and editing the text. Automatic pose landmarks come from the published source. This is a personal study comprising the v1 pilot and the v2 shrinkage analysis, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
 
 ### Local image folders
 
 No photo or video folders are included in the public repository. In the full local workspace, `photos_orientation` supplies the manual ankle examples; `photos_orientation_complete` contains the frame-by-frame review sequences; `photos_orientation_late` retains an earlier late-approach export; and `photos_blind` retains the blind-review examples. These review records are kept locally for traceability rather than duplicated in the public release.
-
-Code licence: **TODO: the author must choose a code licence before one is added.** StatsBomb and Li and Pifer source-data terms remain applicable independently of any future code licence.
