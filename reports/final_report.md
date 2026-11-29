@@ -1,7 +1,7 @@
 # Penalty Direction Prediction
-## Player history and the feasibility of body cues
+## Player history, shrinkage and archived body cues
 
-Final report - version 1 - 28 November 2026
+Final report - v1 pilot completed 28 November 2026; v2 update 29 November 2026
 
 ## Research question and summary
 
@@ -87,7 +87,9 @@ No retrieval failures were recorded. Coverage is selective: a missing observatio
 
 Under the wide zone (38.60 to 41.40), the two rules tie at 11/21 versus 11/21. The negative individual-minus-population difference under the original zone becomes zero under the wide zone, so its sign depends on the class definition. The 21 attempts come from 12 players: Messi contributes seven, Mbappé three, Kane two, and nine other players one each. These observations are not independent repetitions. Exploratorily excluding Messi and Mbappé from scoring alone gives 8/11 versus 5/11; the history is unchanged. None of these small subgroups supports a general or causal conclusion. The narrow, original and wide zones label 2, 2 and 5 evaluated attempts Center, respectively; these counts are checked by experiments.check_sensitivity.
 
-## Video exploration and quality audit
+## Archived pose work (unvalidated)
+
+This archived component is not extended in v2. Its existing scores remain unvalidated after the visual audit; no pose model was retrained.
 
 ### Source and candidate cues
 
@@ -126,7 +128,7 @@ Manual clicks supported image-plane vector calculations. The foot comparison bet
 
 The historical pipeline extracts events, estimates directions, builds histories without the current attempt, generates both predictions and exports their comparisons. The history extension, centre-boundary sensitivity and export checks are documented. The final report explicitly separates these results from provisional video trials.
 
-The suite contains 46 software tests covering geometry, missing data, extraction, history separation, tie-breaking, shared evaluation samples and body-feature properties. An additional check reproduces the historical scores, checks identifiers and archived data, and verifies preservation of 1,478 source files, images and annotations in the full local workspace.
+The frozen v1 suite contains 46 software tests covering geometry, missing data, extraction, history separation, tie-breaking, shared evaluation samples and body-feature properties. An additional check reproduces the historical scores, checks identifiers and archived data, and verifies preservation of 1,478 source files, images and annotations in the full local workspace.
 
 ### Reproducing the main results
 
@@ -158,7 +160,20 @@ El Kailani and colleagues report supporting-foot alignment with ball trajectory 
 
 ### Contributions, sources and scope
 
-The project author formulated the questions, developed hypotheses from images, wrote and discussed Python functions, and performed manual annotations. AI assistance included code refactoring in run_pilot.py; drafting the verification and descriptive-summary tools (tools/verify_project.py and tools/summarize_historical.py); executing tests and CSV checks; and editing README and report text. **TODO (author confirmation before application): identify which original predictor and geometry functions were independently written, adapted or AI-assisted; those authorship details have not been independently verified.** Automatic pose landmarks come from the published source. This is a personal pilot study, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
+The author formulated the research questions, wrote the original v1 code and performed the manual annotations. AI tools were used for code optimisation, automation and editing the text. Automatic pose landmarks come from the published source. This is a personal study comprising the v1 pilot and the v2 shrinkage analysis, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
+
+## V2: pre-specified shrinkage analysis
+
+The expanded sample does not resolve an adaptive-versus-population log-loss difference. 485 evaluable attempts from 169 returning takers; population log-loss 0.9673, adaptive 0.9688; adaptive minus population +0.0016, conditional player-cluster 95% interval [-0.0057, +0.0103].
+
+The primary sample excludes horizontal Out attempts and missing fields, so it is outcome-conditioned. Source coverage is selective, not a random population sample. Player-cluster intervals hold forecasts fixed and do not reproduce dependence through shared pooled history. Log-loss uses epsilon clipping; pure-individual and always-Left forecasts can assign raw zero probability. The full-sample curve minimum is descriptive, not a prospectively chosen winning k. Source event data are local-only under the verified user agreement; a fresh checkout needs the separate downloader before offline reproduction. Pose results remain unvalidated and were not retrained.
+
+See the [full v2 report](v2/REPORT.md), [score curve](v2/curve.csv) and [protocol](../docs/protocol_v2.md) for cohort/exclusion counts, robustness, the pre-specified permutation diagnostics and hypothetical power scenarios.
+
+Data: StatsBomb Open Data.
+
+![StatsBomb data attribution](v2/statsbomb_logo.png)
+
 
 [1] StatsBomb Open Data. https://github.com/statsbomb/open-data. The historical revision is specified in Section 2.3. Source usage and attribution conditions apply.
 

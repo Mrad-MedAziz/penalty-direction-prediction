@@ -1,0 +1,21 @@
+{
+  "offline_network_guard": "socket.connect and socket.getaddrinfo rejected during full rerun",
+  "matched_aggregate_csv_json_outputs": 11,
+  "aggregate_sha256": {
+    "reports/v2/curve.csv": "d43afdf99d877cf93fc7560305e6d77d490424b328f4ae8ac6fddffd4154d3af",
+    "reports/v2/robustness.csv": "3a90a929382963588de75026ccbff7f1e003a3e07be6b72f0748cc20b0c2cbc9",
+    "reports/v2/curve_wide.csv": "ded30cbd1c01dfe07a1f2798ecf2f409d8acfc235a95b7560957ffa72d6b91d1",
+    "reports/v2/curve_shootout.csv": "15c6eefe40cf662ef2f4174732d739ca31dc50506dea95a45a12186e3233c228",
+    "reports/v2/curve_Out_fourth_class.csv": "029ecf40bbc78e77e4fde77c07a206b2239b4017b0f9fb3de5d6f75fd77ea003",
+    "reports/v2/curve_without_Messi_Mbappe.csv": "5094a02188280105f61f32be37f918299d78c20dad7add004a65e7196cbbb0c2",
+    "reports/v2/power.csv": "215bd21369c2711ccab6f87012bfdc2b9cd8c76cf8bda918b81caf7fd940ec95",
+    "reports/v2/curve_narrow.csv": "c6fae7d78e13f691ca59410f2d21e05f75eee5bf20ae4c88eae09a59ca6f970e",
+    "reports/v2/competition_seasons.csv": "d388104c42bec0907cd0915ba49ad6be9cc9be966d03084292c930274584dad5",
+    "reports/v2/curve_non_shootout.csv": "d3b9c6f7b4a0a7bc5462c8c701396d936bbad2143848fb41c572ef04de66a026",
+    "reports/v2/permutation_tests.json": "534be103632049514e083a46b3ce806a525265a4b7174765b4b84a8570c22520"
+  },
+  "matched_figure_png_sha256": {
+    "log_loss_curve.png": "d046d9b7c3ef4921299c4f6a3933b29b1e98a39cf768d4630315f6851d025cb5",
+    "robustness.png": "2459e4b83cce8a773de5ac1c99716eeeddb93bbefa5d6ee4a3025b248d03be15"
+  }
+}

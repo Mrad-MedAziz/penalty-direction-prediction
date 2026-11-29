@@ -1,0 +1,53 @@
+{
+  "within_player_ordering_performance": {
+    "permutation_p": 0.597,
+    "holm_adjusted_p": 0.597,
+    "permutations": 999,
+    "population_minus_adaptive_log_loss": -0.001550260834292305,
+    "interpretation": "Conditional ordering diagnostic; preserves player marginals and holds observed population forecasts fixed. Not a test for all stable individual preferences."
+  },
+  "serial_dependence": {
+    "permutation_p": 0.095,
+    "holm_adjusted_p": 0.28500000000000003,
+    "permutations": 999,
+    "pearson_statistic": 5.48758007544112,
+    "cramers_v": 0.0752150187585333,
+    "conditional_cluster_95_interval": [
+      0.04109241435727895,
+      0.15648981928905847
+    ],
+    "transitions": 485,
+    "transition_table": [
+      [
+        122,
+        22,
+        94
+      ],
+      [
+        25,
+        3,
+        17
+      ],
+      [
+        86,
+        27,
+        89
+      ]
+    ],
+    "interpretation": "Within-player exchangeability null; non-rejection does not establish deliberate randomisation."
+  },
+  "between_player_heterogeneity": {
+    "permutation_p": 0.126,
+    "holm_adjusted_p": 0.28500000000000003,
+    "permutations": 999,
+    "pearson_statistic": 371.4788232764413,
+    "cramers_v": 0.5329213981181492,
+    "conditional_cluster_95_interval": [
+      0.4794890789189844,
+      0.5874689833220387
+    ],
+    "players": 169,
+    "attempts": 654,
+    "interpretation": "Year-blocked permutation; source/competition/opponent confounding remains."
+  }
+}

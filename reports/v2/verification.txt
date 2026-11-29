@@ -1,0 +1,78 @@
+$ python -m pytest -q
+..............................................................           [100%]
+62 passed in 1.88s
+
+$ python run_pilot.py --from-csv data/processed/penalties.csv --output-dir output/reproduction/pilot
+Penalty rows: 64
+Returning-taker observations: 13
+baseline_one_prediction: 7/13 (53.8%)
+baseline_two_prediction: 6/13 (46.2%)
+
+$ python -m tools.verify_project --skip-media-audit --output-dir output/reproduction/verification
+{
+  "protected_files_verified": 0,
+  "media_audit": "skipped",
+  "pilot_rows": 64,
+  "pilot_accuracy": {
+    "baseline_one_prediction": {
+      "correct": 7,
+      "total": 13,
+      "accuracy_percent": 53.84615384615385
+    },
+    "baseline_two_prediction": {
+      "correct": 6,
+      "total": 13,
+      "accuracy_percent": 46.15384615384615
+    }
+  },
+  "enriched_accuracy": {
+    "baseline_one_prediction": {
+      "correct": 14,
+      "total": 21,
+      "accuracy_percent": 66.66666666666666
+    },
+    "baseline_two_prediction": {
+      "correct": 12,
+      "total": 21,
+      "accuracy_percent": 57.14285714285714
+    }
+  },
+  "paired_13_enriched": {
+    "baseline_one_prediction": {
+      "correct": 8,
+      "total": 13,
+      "accuracy_percent": 61.53846153846154
+    },
+    "baseline_two_prediction": {
+      "correct": 8,
+      "total": 13,
+      "accuracy_percent": 61.53846153846154
+    }
+  },
+  "pose_results": "provisional; quality audit failed; not validated",
+  "closure_date": "2026-11-28"
+}
+
+$ python -m experiments.check_sensitivity
+    zone  left_boundary  right_boundary                baseline  correct  total  accuracy_percent  same_21_observations  centre_labels_in_evaluated_sample
+  narrow          39.30           40.70 baseline_one_prediction       14     21         66.666667                  True                                  2
+  narrow          39.30           40.70 baseline_two_prediction       12     21         57.142857                  True                                  2
+original          38.95           41.05 baseline_one_prediction       14     21         66.666667                  True                                  2
+original          38.95           41.05 baseline_two_prediction       12     21         57.142857                  True                                  2
+    wide          38.60           41.40 baseline_one_prediction       11     21         52.380952                  True                                  5
+    wide          38.60           41.40 baseline_two_prediction       11     21         52.380952                  True                                  5
+
+Original 21 attempts by player:
+ player_id                              player  evaluated_penalties  population_correct  player_correct  share_percent
+    5503.0      Lionel Andrés Messi Cuccittini                    7                   3               4      33.333333
+    3009.0                Kylian Mbappé Lottin                    3                   3               3      14.285714
+   10955.0                          Harry Kane                    2                   2               2       9.523810
+    5207.0 Cristiano Ronaldo dos Santos Aveiro                    1                   1               0       4.761905
+   28263.0               Gonzalo Ariel Montiel                    1                   1               0       4.761905
+   16308.0              Leandro Daniel Paredes                    1                   1               1       4.761905
+    5463.0                         Luka Modrić                    1                   1               1       4.761905
+    5469.0                    Marcelo Brozović                    1                   0               0       4.761905
+    4320.0       Neymar da Silva Santos Junior                    1                   0               0       4.761905
+    3441.0                       Nikola Vlašić                    1                   0               0       4.761905
+    5668.0                  Robert Lewandowski                    1                   1               0       4.761905
+    5203.0            Sergio Busquets i Burgos                    1                   1               1       4.761905
