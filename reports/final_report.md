@@ -132,7 +132,7 @@ The frozen v1 suite contains 46 software tests covering geometry, missing data, 
 
 ### Reproducing the main results
 
-Create a Python environment and install the dependencies from requirements.txt. The requirements-lock.txt file records the installed closure environment, including optional report tools. Reproduction from the published CSV files does not require network access after dependency installation.
+Create a Python environment and install the dependencies from requirements.txt and src/v2/requirements.txt for the combined test suite. The requirements-lock.txt file records the installed closure environment, including optional report tools. Reproduction from the published CSV files does not require network access after dependency installation.
 
 ```text
 source .venv/bin/activate
@@ -142,8 +142,10 @@ python run_pilot.py \
   --output-dir output/reproduction/pilot
 python -m tools.verify_project --skip-media-audit \
   --output-dir output/reproduction/verification
-python -m experiments.check_sensitivity
-python -m tools.summarize_historical
+python -m experiments.check_sensitivity \
+  > output/reproduction/sensitivity.txt
+python -m tools.summarize_historical \
+  > output/reproduction/historical_summary.json
 ```
 
 The commands have distinct scopes. run_pilot.py `--from-csv` reproduces the tournament-only evaluation rows. tools.verify_project recomputes historical predictions for the tournament-only and enriched samples, checks their scores and regenerates final_results.csv in the chosen output directory. It copies saved pose-model summary CSVs rather than recomputing those scores. experiments.check_sensitivity runs the centre-zone checks without network access; its generated files go to data/processed/expanded_history/sensitivity/ and are not committed. The public-checkout command explicitly skips the unpublished-media audit.
@@ -160,13 +162,17 @@ El Kailani and colleagues report supporting-foot alignment with ball trajectory 
 
 ### Contributions, sources and scope
 
-The author formulated the research questions, wrote the original v1 code and performed the manual annotations. AI tools were used for code optimisation, automation and editing the text. Automatic pose landmarks come from the published source. This is a personal study comprising the v1 pilot and the v2 shrinkage analysis, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
+The author formulated the research questions, wrote the original v1 code and performed the manual annotations. AI tools (ChatGPT/Codex) were used to implement the v2 pipeline and tests, optimise code, run verification and automation, and edit the text. Automatic pose landmarks come from the published source. This is a personal study comprising the v1 pilot and the v2 shrinkage analysis, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
 
 ## V2: pre-specified shrinkage analysis
 
 The expanded sample does not resolve an adaptive-versus-population log-loss difference. 485 evaluable attempts from 169 returning takers; population log-loss 0.9673, adaptive 0.9688; adaptive minus population +0.0016, conditional player-cluster 95% interval [-0.0057, +0.0103].
 
-The primary sample excludes horizontal Out attempts and missing fields, so it is outcome-conditioned. Source coverage is selective, not a random population sample. Player-cluster intervals hold forecasts fixed and do not reproduce dependence through shared pooled history. Log-loss uses epsilon clipping; pure-individual and always-Left forecasts can assign raw zero probability. The full-sample curve minimum is descriptive, not a prospectively chosen winning k. Source event data are local-only under the verified user agreement; a fresh checkout needs the separate downloader before offline reproduction. Pose results remain unvalidated and were not retrained.
+The primary sample excludes horizontal Out attempts and missing fields, so it is outcome-conditioned. Evaluation includes only players with an earlier available eligible penalty, and coverage is selective rather than a random population sample. Player-cluster intervals hold forecasts fixed: they neither re-run the choice of k nor rebuild the shared history, so they may understate uncertainty. Log-loss clips probabilities below 1e-6 and renormalises; raw individual and always-Left forecasts can assign zero probability to observed outcomes. The fixed-grid minimum at k=64 is descriptive, not a prospectively chosen winner. The power simulation is hypothetical, not the actual study power. V2 source event data stay local; the archived v1 CSV redistribution question remains unresolved. Pose results remain unvalidated and were not retrained.
+
+Under the wide centre zone (38.60 to 41.40), adaptive-minus-population log-loss is +0.0058, with a conditional player-cluster 95% interval [+0.0005, +0.0118], favouring the population rule. The original interval includes zero. Both point estimates are positive; the uncertainty conclusion changes with the class definition, rather than the point-estimate sign.
+
+The v2 protocol was committed before any v2 model was scored, with the pre-result licence clarification and the user-requested amendment fixing k=4, a 20-attempt burn-in and tie preference. Source collection had begun before the latter amendment; scoring had not.
 
 See the [full v2 report](v2/REPORT.md), [score curve](v2/curve.csv) and [protocol](../docs/protocol_v2.md) for cohort/exclusion counts, robustness, the pre-specified permutation diagnostics and hypothetical power scenarios.
 

@@ -1,6 +1,6 @@
-# Research objective and completion
+# Archived v1 research objective and completion
 
-**Version 1 completed on 28 November 2026.**
+**Version 1 completed on 28 November 2026.** This document records the v1 objective. The current v2 question, model family, chronological validation and amendments are specified in the [v2 protocol](docs/protocol_v2.md); see the [v2 report](reports/v2/REPORT.md) for results.
 
 ## Main question
 

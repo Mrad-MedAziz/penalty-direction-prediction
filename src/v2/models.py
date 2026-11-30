@@ -1,4 +1,4 @@
-"""Raw shrinkage probabilities and the pre-registered numerical scoring rule."""
+"""Raw shrinkage probabilities and the pre-specified numerical scoring rule."""
 import numpy as np
 from .config import GRID, EPSILON
 

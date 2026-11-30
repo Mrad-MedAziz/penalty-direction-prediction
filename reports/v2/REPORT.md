@@ -110,7 +110,7 @@ Adaptive selection frequencies (not a single hindsight winner):
 }
 ```
 
-The primary sample excludes horizontal Out attempts and missing fields, so it is outcome-conditioned. Source coverage is selective, not a random population sample. Player-cluster intervals hold forecasts fixed and do not reproduce dependence through shared pooled history. Log-loss uses epsilon clipping; pure-individual and always-Left forecasts can assign raw zero probability. The full-sample curve minimum is descriptive, not a prospectively chosen winning k. Source event data are local-only under the verified user agreement; a fresh checkout needs the separate downloader before offline reproduction. Pose results remain unvalidated and were not retrained.
+The primary sample excludes horizontal Out attempts and missing fields, so it is outcome-conditioned. Evaluation includes only players with an earlier available eligible penalty, and coverage is selective rather than a random population sample. Player-cluster intervals hold forecasts fixed: they neither re-run the choice of k nor rebuild the shared history, so they may understate uncertainty. Log-loss clips probabilities below 1e-6 and renormalises; raw individual and always-Left forecasts can assign zero probability to observed outcomes. The fixed-grid minimum at k=64 is descriptive, not a prospectively chosen winner. The power simulation is hypothetical, not the actual study power. V2 source event data stay local; the archived v1 CSV redistribution question remains unresolved. Pose results remain unvalidated and were not retrained.
 
 ## Pre-specified robustness
 
@@ -215,10 +215,10 @@ Full simulation grid: power.csv. Values near 80% have Monte Carlo uncertainty; n
 
 ## Reproduction, rights and open items
 
-One network-free command from the saved local input CSVs: `python -m src.v2.run`. A new checkout first installs src/v2/requirements.txt and runs `python -m src.v2.data` against the pinned official source. Inputs, event inventories, raw caches and per-attempt forecasts are deliberately not redistributed. Only aggregate analysis is committed.
+One network-free command from the saved local input CSVs: `python -m src.v2.run`. A new checkout first installs src/v2/requirements.txt and runs `python -m src.v2.data` against the pinned official source. Inputs, event inventories, raw caches and per-attempt forecasts are deliberately not redistributed. Only aggregate v2 analysis is committed; the archived v1 source-record packaging is a separate unresolved issue described in the cleanup audit.
 
-TODO: author verification of source-user-agreement registration/compliance obligations and permission to redistribute the already committed v1 event-level CSVs. TODO: code licence choice. TODO: original-function authorship confirmation remains open in final_report section 4.5. No other event provider was included because no additional licence/convention audit was completed.
+Permission for redistribution of the already committed v1 source records and source-agreement registration/compliance have not been verified. The file-by-file audit in ../cleanup_audit.md lists the options; no other event provider was included without a completed licence/convention audit.
 
-V2 implementation and report generation used AI assistance. The user specified the research tasks, k=4 default, twenty-attempt burn-in and tie preference; original-function authorship remains an author-only TODO.
+The author formulated the research questions, wrote the original v1 code and performed the manual annotations. AI tools (ChatGPT/Codex) were used to implement the v2 pipeline and tests, optimise code, run verification and automation, and edit the text. Automatic pose landmarks come from the published source. This is a personal study comprising the v1 pilot and the v2 shrinkage analysis, without a claim of an established biomechanical result, a newly trained neural network or operational goalkeeper performance.
 
 Optional online-learning/regret baselines were not planned or run. They would require a separately committed protocol amendment. Pose work is archived and unvalidated; no new pose model was trained.

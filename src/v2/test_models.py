@@ -1,4 +1,4 @@
-"""Synthetic fixtures verify the pre-registered estimator, not football results."""
+"""Synthetic fixtures verify the pre-specified estimator, not football results."""
 import numpy as np
 import pytest
 from .models import population, shrinkage, scoring_probabilities, losses

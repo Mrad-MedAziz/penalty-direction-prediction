@@ -4,8 +4,8 @@
 | --- | --- |
 | `.gitignore` | Keep source inputs, event predictions, caches and inclusion fragments local. |
 | `README.md` | Lead with v2 evidence, curve, reproduction and limitations; archive v1 and pose work. |
-| `docs/protocol_v2.md` | Pre-register the design, licence packaging, and user-requested k=4/20-attempt rule. |
-| `output/pdf/final_report.pdf` | Rebuild and visually verify every page of the extended report. |
+| `docs/protocol_v2.md` | Pre-specify the design, licence packaging, and user-requested k=4/20-attempt rule. |
+| `reports/final_report.pdf` | Rebuild and visually verify every page of the extended report. |
 | `reports/final_report.md` | Add the short v2 result and explicitly archive unvalidated pose work. |
 | `reports/final_report.tex` | Synchronise the report, preserve section 4.5 and add source attribution. |
 | `reports/v2/CHANGELOG.md` | List every changed file and its purpose. |
@@ -20,7 +20,7 @@
 | `reports/v2/curve_wide.csv` | Save full fixed-grid/reference/adaptive scores for this registered scenario. |
 | `reports/v2/curve_without_Messi_Mbappe.csv` | Save full fixed-grid/reference/adaptive scores for this registered scenario. |
 | `reports/v2/installed_environment.txt` | Record the actually installed computation environment. |
-| `reports/v2/log_loss_curve.pdf` | Render the full pre-specified curve with population and adaptive references. |
+| `reports/v2/log_loss_curve.pdf` (local export, no longer tracked) | Regenerated vector export; the linked PNG is the retained figure. |
 | `reports/v2/log_loss_curve.png` | Render the full pre-specified curve with population and adaptive references. |
 | `reports/v2/offline_reproduction.txt` | Preserve the full network-disabled analysis rerun log. |
 | `reports/v2/permutation_tests.json` | Save the registered diagnostics with raw and Holm-adjusted p-values. |
@@ -43,3 +43,10 @@
 | `src/v2/sequential.py` | Implement past-only histories, burn-in and same-day-safe k selection. |
 | `src/v2/test_models.py` | Test simplex, raw limits, clipping, burn-in and tie rules using synthetic fixtures. |
 | `src/v2/test_sequence.py` | Test current, future, same-day and same-match information availability. |
+
+## Documentation and layout cleanup (30 November 2026)
+
+- The approved file-by-file inventory, data audit, removals and moves are recorded in `../cleanup_audit.md`.
+- `readme_verification.txt` records the fresh-clone README commands, unchanged numerical outputs, link checks and protocol-ancestry results.
+- The final PDF is now `../final_report.pdf`; source files stay beside it. The generic point picker is `../../tools/annotation/point_picker.html`.
+- Existing numerical evidence and all 19 original CSVs remain unchanged.

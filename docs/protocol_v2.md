@@ -92,4 +92,4 @@ This clarification changes publication packaging, not data inclusion or any stat
 
 ## User-requested amendment before model evaluation
 
-The user fixed default k=4, a burn-in of 20 available earlier evaluated attempts, and ties towards k=4. This amendment was committed before any v2 prediction, model score, bootstrap, permutation or power result was computed. Source-downloader implementation and collection had begun under the existing pre-registered data rules; those are not represented as having begun after this amendment. All other statistical and inclusion rules are unchanged.
+The user fixed default k=4, a burn-in of 20 available earlier evaluated attempts, and ties towards k=4. This amendment was committed before any v2 prediction, model score, bootstrap, permutation or power result was computed. Source-downloader implementation and collection had begun under the existing pre-specified data rules; those are not represented as having begun after this amendment. All other statistical and inclusion rules are unchanged.

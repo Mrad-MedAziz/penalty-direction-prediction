@@ -47,3 +47,7 @@ reports/v2/predictions/
 # Generated inclusion fragments; final text is in README and the main report
 reports/v2/readme_top.md
 reports/v2/report_section.md
+
+# Regenerated convenience outputs; canonical reports and PNGs remain tracked
+reports/verification.json
+reports/v2/log_loss_curve.pdf
