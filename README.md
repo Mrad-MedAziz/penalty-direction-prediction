@@ -62,4 +62,4 @@ Historical events come from [StatsBomb Open Data](https://github.com/statsbomb/o
 
 ## Credits
 
-The author formulated the research questions, wrote the original v1 code and performed the manual annotations. ChatGPT and Codex assisted with v2 implementation, tests, verification, automation and editing. The archived v1 pose exploration used Li and Pifer’s [EPL Penalty Kick Data Recorded by a Computer Vision Model](https://doi.org/10.17632/brx9bsxnpx.1).
+Codex assisted with verification, automation and code optimization. The archived v1 pose exploration used Li and Pifer’s [EPL Penalty Kick Data Recorded by a Computer Vision Model](https://doi.org/10.17632/brx9bsxnpx.1).
